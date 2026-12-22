@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /account.html
+Disallow: /learn.html
+
+Sitemap: https://serjanyabloko.github.io/kursor/sitemap.xml

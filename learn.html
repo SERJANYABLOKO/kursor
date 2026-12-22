@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обучение — КУРСОР</title>
+  <meta name="description" content="Личная страница обучения КУРСОР.">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="kursor-base" content="">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="canonical" href="https://serjanyabloko.github.io/kursor/learn.html">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="КУРСОР">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Обучение — КУРСОР">
+  <meta property="og:description" content="Личная страница обучения КУРСОР.">
+  <meta property="og:url" content="https://serjanyabloko.github.io/kursor/learn.html">
+  <meta property="og:image" content="https://serjanyabloko.github.io/kursor/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/learn.css">
+</head>
+<body class="page-learn">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="learn-top" id="learnTop">
+  <div class="learn-top-left">
+    <a class="logo" href="index.html" aria-label="КУРСОР — на главную">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5.2 3.4 19.6 12l-6.9 1.9L9.3 20.8 5.2 3.4Z" fill="currentColor"/></svg></span>
+      <span class="logo-word">КУРСОР</span>
+    </a>
+    <a class="learn-back" id="learnBack" href="index.html#courses">← К курсу</a>
+  </div>
+  <div class="learn-top-center">
+    <span id="learnCourseTitle">Обучение</span>
+    <div class="learn-top-progress" aria-hidden="true"><i id="learnTopBar"></i></div>
+  </div>
+  <div class="learn-top-right" id="learnTopRight">
+    <span class="learn-top-count" id="learnTopCount">0 / 9</span>
+    <a class="user-chip" data-account-link href="account.html" hidden>
+      <span data-user-initial>Я</span><span data-user-name>Аккаунт</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="learn-loading" id="learnLoading"><span class="spinner"></span> Загружаем курс…</div>
+
+  <!-- Если доступа нет -->
+  <section class="learn-paywall" id="learnPaywall" hidden>
+    <div class="paywall-card">
+      <div class="paywall-lock" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="3" stroke="currentColor" stroke-width="2"/><path d="M8.5 10V7.5a3.5 3.5 0 017 0V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="15" r="1.4" fill="currentColor"/></svg>
+      </div>
+      <span class="kicker">Курс пока закрыт</span>
+      <h1 id="paywallTitle">Открой этот курс</h1>
+      <p id="paywallText">Оформи подписку — и все 10 курсов, включая этот, будут доступны сразу. Или купи курс навсегда.</p>
+      <div class="paywall-actions">
+        <button class="btn btn-lime btn-lg btn-block" type="button" id="paywallSub">Учиться по подписке — 0 ₽</button>
+        <button class="btn btn-outline btn-lg btn-block" type="button" id="paywallBuy">Купить курс навсегда</button>
+      </div>
+      <p class="paywall-note" id="paywallNote">Демо-режим: оплата имитируется, деньги не списываются</p>
+      <a class="paywall-back" id="paywallBack" href="index.html#courses">← Вернуться к описанию курса</a>
+    </div>
+  </section>
+
+  <!-- Обучение -->
+  <div class="learn-shell" id="learnShell" hidden>
+    <aside class="learn-sidebar" id="learnSidebar" aria-label="Программа курса">
+      <div class="ls-head">
+        <span class="kicker">Программа</span>
+        <button class="ls-close" type="button" data-close-sidebar aria-label="Закрыть программу">×</button>
+      </div>
+      <div class="ls-progress">
+        <span id="lsDoneLabel">Пройдено 0 из 9</span>
+        <div class="ls-bar" aria-hidden="true"><i id="lsBar"></i></div>
+      </div>
+      <nav class="ls-modules" id="lsModules"></nav>
+    </aside>
+    <div class="ls-backdrop" id="lsBackdrop" data-close-sidebar></div>
+
+    <div class="learn-main">
+      <div class="learn-mobile-bar">
+        <button class="btn btn-outline btn-sm" type="button" data-open-sidebar>☰ Программа курса</button>
+        <span id="learnMobileCount">0 / 9</span>
+      </div>
+
+      <article class="lesson-card">
+        <div class="lesson-eyebrow">
+          <span id="lessonModule">Модуль 1</span><span class="dot">·</span>
+          <span id="lessonCounter">Урок 1 из 9</span>
+          <span class="lesson-time" id="lessonTime">≈ 25 мин</span>
+        </div>
+        <h1 id="lessonTitle">Загрузка…</h1>
+        <p class="lesson-lead" id="lessonLead"></p>
+
+        <section class="lesson-section" aria-labelledby="codeHeading">
+          <div class="ls-title-row">
+            <span class="sec-num">01</span>
+            <h2 id="codeHeading">Пример кода</h2>
+          </div>
+          <div class="code-wrap">
+            <button class="copy-code" type="button" data-copy-code>Копировать</button>
+            <pre class="code-block" tabindex="0"><code id="lessonCode"></code></pre>
+          </div>
+        </section>
+
+        <section class="lesson-section" aria-labelledby="practiceHeading">
+          <div class="ls-title-row">
+            <span class="sec-num">02</span>
+            <h2 id="practiceHeading">Практика</h2>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon" aria-hidden="true">✎</span>
+            <div>
+              <strong>Задание</strong>
+              <p id="lessonPractice"></p>
+            </div>
+          </div>
+          <p class="practice-hint">Выполни задание в своём редакторе, затем отметь урок пройденным — прогресс сохранится в этом браузере.</p>
+        </section>
+
+        <div class="lesson-nav">
+          <button class="btn btn-outline" type="button" id="prevLesson">← Назад</button>
+          <button class="btn btn-ink btn-lg" type="button" id="nextLesson">Отметить и продолжить →</button>
+        </div>
+
+        <section class="certificate" id="certificate" aria-label="Сертификат о прохождении курса" hidden>
+          <div class="certificate-inner">
+            <span class="cert-seal" aria-hidden="true">КУРС<br>ПРОЙДЕН</span>
+            <div class="cert-kicker">КУРСОР · сертификат о прохождении</div>
+            <h2>Курс пройден!</h2>
+            <p class="cert-course" id="certCourse"></p>
+            <div class="cert-name" id="certName">Студент</div>
+            <div class="cert-sub">успешно завершил(а) все уроки и практики курса</div>
+            <div class="cert-row">
+              <span id="certMeta">9 из 9 уроков</span>
+              <span id="certDate"></span>
+            </div>
+            <div class="certificate-actions">
+              <a class="btn btn-ink btn-sm" href="account.html">В личный кабинет</a>
+              <a class="btn btn-outline btn-sm" href="index.html#courses">Выбрать следующий курс</a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/learn.js"></script>
+</body>
+</html>

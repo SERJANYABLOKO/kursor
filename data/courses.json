@@ -1,0 +1,1979 @@
+{
+  "brand": "КУРСОР",
+  "siteUrl": "https://serjanyabloko.github.io/kursor/",
+  "repoUrl": "https://github.com/SERJANYABLOKO/kursor",
+  "subscription": {
+    "monthly": 399,
+    "annual": 2990,
+    "annual_per_month": 249,
+    "annual_save": 1798,
+    "annual_save_percent": 38
+  },
+  "totalPrice": 3940,
+  "minPrice": 149,
+  "maxPrice": 749,
+  "totalLessons": 90,
+  "categories": [
+    "Frontend",
+    "Python",
+    "Инструменты",
+    "Продвижение",
+    "AI"
+  ],
+  "courses": [
+    {
+      "slug": "html",
+      "num": "01",
+      "title": "HTML с нуля: первый сайт",
+      "category": "Frontend",
+      "price": 149,
+      "level": "Новичок",
+      "hours": 6,
+      "accent": "#ff7b54",
+      "accent_ink": "#0b0c0e",
+      "popular": 95,
+      "rank": 4,
+      "desc": "Поймёшь, как устроен сайт, и сверстаешь первую страницу на чистом HTML — от структуры до ссылок и форм.",
+      "lead": "Начни с фундамента веба. Разберёшься, из чего состоят страницы, научишься строить семантическую разметку и соберёшь первый полноценный лендинг — без сложных инструментов и лишней теории.",
+      "tags": [
+        "html",
+        "верстка",
+        "сайт",
+        "frontend",
+        "теги",
+        "лендинг"
+      ],
+      "outcomes": [
+        "Понимать, как браузер читает HTML-код",
+        "Строить структуру страницы из секций и блоков",
+        "Использовать семантические теги и атрибуты",
+        "Добавлять ссылки, изображения, таблицы и формы",
+        "Собрать основу лендинга с навигацией и формой"
+      ],
+      "project": {
+        "title": "Лендинг кофейни «Зерно»",
+        "desc": "Свёрстаешь одностраничник с шапкой, преимуществами, меню, формой записи и подвалом — только на HTML."
+      },
+      "modules": [
+        {
+          "title": "Как устроен веб и HTML",
+          "code": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Мой первый сайт</title>\n</head>\n<body>\n  <h1>Привет, веб!</h1>\n  <p>Это моя первая страница.</p>\n</body>\n</html>",
+          "lessons": [
+            {
+              "t": "Как браузер показывает сайт",
+              "d": "Клиент отправляет запрос, сервер возвращает HTML, а браузер собирает страницу из тегов.",
+              "p": "Открой любой сайт, нажми «Просмотр кода страницы» и найди тег <body>."
+            },
+            {
+              "t": "Структура HTML-документа",
+              "d": "Каркас страницы состоит из <!DOCTYPE html>, <head> и <body> — без них браузер не поймёт документ.",
+              "p": "Создай файл index.html и собери минимальный каркас документа по памяти."
+            },
+            {
+              "t": "Теги, атрибуты и вложенность",
+              "d": "Теги задают смысл элементов, атрибуты — их параметры, а вложенность выстраивает дерево страницы.",
+              "p": "Сделай заголовок, абзац и ссылку с атрибутом href; проверь вложенность тегов."
+            }
+          ]
+        },
+        {
+          "title": "Структура и контент страницы",
+          "code": "<header>\n  <nav>\n    <a href=\"#menu\">Меню</a>\n    <a href=\"#contacts\">Контакты</a>\n  </nav>\n</header>\n<main>\n  <section id=\"menu\">\n    <h2>Наше меню</h2>\n    <img src=\"coffee.jpg\" alt=\"Чашка кофе\">\n  </section>\n</main>",
+          "lessons": [
+            {
+              "t": "Семантика: header, main, footer",
+              "d": "Семантические теги объясняют браузеру и поисковикам, где шапка, основное содержимое и подвал.",
+              "p": "Разметь каркас будущего лендинга тегами header, main, section и footer."
+            },
+            {
+              "t": "Текст, списки и изображения",
+              "d": "Заголовки h1–h6 задают иерархию, списки группируют пункты, а тег img выводит картинку с alt-описанием.",
+              "p": "Добавь в каркас заголовок, маркированный список преимуществ и изображение с alt."
+            },
+            {
+              "t": "Ссылки и навигация",
+              "d": "Тег a связывает страницы и якоря, а атрибут target помогает открывать внешние ссылки в новой вкладке.",
+              "p": "Собери меню из трёх якорных ссылок на секции страницы."
+            }
+          ]
+        },
+        {
+          "title": "Формы и первый лендинг",
+          "code": "<form action=\"/order\" method=\"post\">\n  <label for=\"name\">Как вас зовут?</label>\n  <input id=\"name\" name=\"name\" type=\"text\" required>\n\n  <label for=\"phone\">Телефон</label>\n  <input id=\"phone\" name=\"phone\" type=\"tel\">\n\n  <button type=\"submit\">Записаться</button>\n</form>",
+          "lessons": [
+            {
+              "t": "Формы: поля и кнопки",
+              "d": "Форма собирает данные пользователя: input, textarea и button связываются через name и label.",
+              "p": "Сверстай форму записи: имя, телефон и кнопка «Записаться»."
+            },
+            {
+              "t": "Таблицы и полезные атрибуты",
+              "d": "Таблицы помогают показать цены или расписание, а id, class и data-* — связать разметку со стилями и скриптами.",
+              "p": "Добавь таблицу с тремя напитками и ценами, проставь классы для будущего оформления."
+            },
+            {
+              "t": "Собираем лендинг «Зерно»",
+              "d": "Объединяем шапку, секции, форму и подвал в цельную страницу и проверяем валидность разметки.",
+              "p": "Собери все блоки лендинга в index.html и проверь документ через валидатор W3C."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Как устроен веб и HTML",
+          "lesson": 0,
+          "index": 0,
+          "title": "Как браузер показывает сайт",
+          "desc": "Клиент отправляет запрос, сервер возвращает HTML, а браузер собирает страницу из тегов.",
+          "practice": "Открой любой сайт, нажми «Просмотр кода страницы» и найди тег <body>.",
+          "code": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Мой первый сайт</title>\n</head>\n<body>\n  <h1>Привет, веб!</h1>\n  <p>Это моя первая страница.</p>\n</body>\n</html>"
+        },
+        {
+          "module": 0,
+          "module_title": "Как устроен веб и HTML",
+          "lesson": 1,
+          "index": 1,
+          "title": "Структура HTML-документа",
+          "desc": "Каркас страницы состоит из <!DOCTYPE html>, <head> и <body> — без них браузер не поймёт документ.",
+          "practice": "Создай файл index.html и собери минимальный каркас документа по памяти.",
+          "code": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Мой первый сайт</title>\n</head>\n<body>\n  <h1>Привет, веб!</h1>\n  <p>Это моя первая страница.</p>\n</body>\n</html>"
+        },
+        {
+          "module": 0,
+          "module_title": "Как устроен веб и HTML",
+          "lesson": 2,
+          "index": 2,
+          "title": "Теги, атрибуты и вложенность",
+          "desc": "Теги задают смысл элементов, атрибуты — их параметры, а вложенность выстраивает дерево страницы.",
+          "practice": "Сделай заголовок, абзац и ссылку с атрибутом href; проверь вложенность тегов.",
+          "code": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Мой первый сайт</title>\n</head>\n<body>\n  <h1>Привет, веб!</h1>\n  <p>Это моя первая страница.</p>\n</body>\n</html>"
+        },
+        {
+          "module": 1,
+          "module_title": "Структура и контент страницы",
+          "lesson": 0,
+          "index": 3,
+          "title": "Семантика: header, main, footer",
+          "desc": "Семантические теги объясняют браузеру и поисковикам, где шапка, основное содержимое и подвал.",
+          "practice": "Разметь каркас будущего лендинга тегами header, main, section и footer.",
+          "code": "<header>\n  <nav>\n    <a href=\"#menu\">Меню</a>\n    <a href=\"#contacts\">Контакты</a>\n  </nav>\n</header>\n<main>\n  <section id=\"menu\">\n    <h2>Наше меню</h2>\n    <img src=\"coffee.jpg\" alt=\"Чашка кофе\">\n  </section>\n</main>"
+        },
+        {
+          "module": 1,
+          "module_title": "Структура и контент страницы",
+          "lesson": 1,
+          "index": 4,
+          "title": "Текст, списки и изображения",
+          "desc": "Заголовки h1–h6 задают иерархию, списки группируют пункты, а тег img выводит картинку с alt-описанием.",
+          "practice": "Добавь в каркас заголовок, маркированный список преимуществ и изображение с alt.",
+          "code": "<header>\n  <nav>\n    <a href=\"#menu\">Меню</a>\n    <a href=\"#contacts\">Контакты</a>\n  </nav>\n</header>\n<main>\n  <section id=\"menu\">\n    <h2>Наше меню</h2>\n    <img src=\"coffee.jpg\" alt=\"Чашка кофе\">\n  </section>\n</main>"
+        },
+        {
+          "module": 1,
+          "module_title": "Структура и контент страницы",
+          "lesson": 2,
+          "index": 5,
+          "title": "Ссылки и навигация",
+          "desc": "Тег a связывает страницы и якоря, а атрибут target помогает открывать внешние ссылки в новой вкладке.",
+          "practice": "Собери меню из трёх якорных ссылок на секции страницы.",
+          "code": "<header>\n  <nav>\n    <a href=\"#menu\">Меню</a>\n    <a href=\"#contacts\">Контакты</a>\n  </nav>\n</header>\n<main>\n  <section id=\"menu\">\n    <h2>Наше меню</h2>\n    <img src=\"coffee.jpg\" alt=\"Чашка кофе\">\n  </section>\n</main>"
+        },
+        {
+          "module": 2,
+          "module_title": "Формы и первый лендинг",
+          "lesson": 0,
+          "index": 6,
+          "title": "Формы: поля и кнопки",
+          "desc": "Форма собирает данные пользователя: input, textarea и button связываются через name и label.",
+          "practice": "Сверстай форму записи: имя, телефон и кнопка «Записаться».",
+          "code": "<form action=\"/order\" method=\"post\">\n  <label for=\"name\">Как вас зовут?</label>\n  <input id=\"name\" name=\"name\" type=\"text\" required>\n\n  <label for=\"phone\">Телефон</label>\n  <input id=\"phone\" name=\"phone\" type=\"tel\">\n\n  <button type=\"submit\">Записаться</button>\n</form>"
+        },
+        {
+          "module": 2,
+          "module_title": "Формы и первый лендинг",
+          "lesson": 1,
+          "index": 7,
+          "title": "Таблицы и полезные атрибуты",
+          "desc": "Таблицы помогают показать цены или расписание, а id, class и data-* — связать разметку со стилями и скриптами.",
+          "practice": "Добавь таблицу с тремя напитками и ценами, проставь классы для будущего оформления.",
+          "code": "<form action=\"/order\" method=\"post\">\n  <label for=\"name\">Как вас зовут?</label>\n  <input id=\"name\" name=\"name\" type=\"text\" required>\n\n  <label for=\"phone\">Телефон</label>\n  <input id=\"phone\" name=\"phone\" type=\"tel\">\n\n  <button type=\"submit\">Записаться</button>\n</form>"
+        },
+        {
+          "module": 2,
+          "module_title": "Формы и первый лендинг",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем лендинг «Зерно»",
+          "desc": "Объединяем шапку, секции, форму и подвал в цельную страницу и проверяем валидность разметки.",
+          "practice": "Собери все блоки лендинга в index.html и проверь документ через валидатор W3C.",
+          "code": "<form action=\"/order\" method=\"post\">\n  <label for=\"name\">Как вас зовут?</label>\n  <input id=\"name\" name=\"name\" type=\"text\" required>\n\n  <label for=\"phone\">Телефон</label>\n  <input id=\"phone\" name=\"phone\" type=\"tel\">\n\n  <button type=\"submit\">Записаться</button>\n</form>"
+        }
+      ],
+      "short": "HTML с нуля",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса HTML с нуля: первый сайт\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs><pattern id=\"html-dots\" width=\"14\" height=\"14\" patternUnits=\"userSpaceOnUse\"><circle cx=\"2\" cy=\"2\" r=\"1.5\" fill=\"#fff3df\" opacity=\".45\"/></pattern></defs>\n    <rect width=\"400\" height=\"230\" fill=\"#ff7b54\"/>\n    <rect width=\"150\" height=\"230\" fill=\"url(#html-dots)\"/>\n    <circle cx=\"44\" cy=\"196\" r=\"62\" fill=\"#ffb38a\" opacity=\".55\"/>\n    <text x=\"16\" y=\"220\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"900\" font-size=\"88\" fill=\"#fff3df\" letter-spacing=\"-4\">&lt;/&gt;</text>\n    <g transform=\"rotate(-4 270 125)\">\n      <rect x=\"162\" y=\"42\" width=\"220\" height=\"170\" rx=\"16\" fill=\"#fff7ea\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <line x1=\"162\" y1=\"76\" x2=\"382\" y2=\"76\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"180\" cy=\"59\" r=\"4.5\" fill=\"#ff6b4a\"/><circle cx=\"195\" cy=\"59\" r=\"4.5\" fill=\"#ffd43b\"/><circle cx=\"210\" cy=\"59\" r=\"4.5\" fill=\"#12b886\"/>\n      <rect x=\"180\" y=\"92\" width=\"82\" height=\"15\" rx=\"7.5\" fill=\"#0b0c0e\"/>\n      <rect x=\"180\" y=\"117\" width=\"122\" height=\"8\" rx=\"4\" fill=\"#0b0c0e\" opacity=\".28\"/>\n      <rect x=\"180\" y=\"132\" width=\"96\" height=\"8\" rx=\"4\" fill=\"#0b0c0e\" opacity=\".28\"/>\n      <rect x=\"180\" y=\"152\" width=\"62\" height=\"22\" rx=\"11\" fill=\"#ccff3f\" stroke=\"#0b0c0e\" stroke-width=\"2\"/>\n      <rect x=\"312\" y=\"92\" width=\"54\" height=\"82\" rx=\"10\" fill=\"#ffd6c4\" stroke=\"#0b0c0e\" stroke-width=\"2\"/>\n      <path d=\"M322 150l12-16 10 10 8-8 8 14\" fill=\"none\" stroke=\"#0b0c0e\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <circle cx=\"328\" cy=\"108\" r=\"6\" fill=\"#ff7b54\"/>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "css",
+      "num": "02",
+      "title": "CSS: вёрстка и анимации",
+      "category": "Frontend",
+      "price": 199,
+      "level": "Новичок",
+      "hours": 8,
+      "accent": "#4f63ff",
+      "accent_ink": "#ffffff",
+      "popular": 90,
+      "rank": 7,
+      "desc": "Превратишь HTML-разметку в аккуратный адаптивный сайт: Flexbox, Grid, анимации и современный дизайн.",
+      "lead": "HTML отвечает за смысл, CSS — за впечатление. Освоишь селекторы, каскад и раскладки, соберёшь адаптивный лендинг с анимациями и поймёшь, как превращать макет в код.",
+      "tags": [
+        "css",
+        "верстка",
+        "flexbox",
+        "grid",
+        "анимации",
+        "адаптив",
+        "frontend"
+      ],
+      "outcomes": [
+        "Уверенно работать с селекторами, каскадом и специфичностью",
+        "Строить раскладки на Flexbox и CSS Grid",
+        "Делать адаптив под мобильные, планшеты и десктоп",
+        "Оформлять текст, кнопки, карточки и формы",
+        "Добавлять плавные анимации и переходы"
+      ],
+      "project": {
+        "title": "Адаптивный лендинг с анимациями",
+        "desc": "Оформишь страницу из курса HTML: подберёшь палитру и шрифты, соберёшь сетку и добавишь hover-эффекты."
+      },
+      "modules": [
+        {
+          "title": "Селекторы и каскад",
+          "code": "* { box-sizing: border-box; }\n\n.card {\n  max-width: 360px;\n  padding: 24px;\n  border: 1.5px solid #0b0c0e;\n  border-radius: 24px;\n  background: #fffdf8;\n  box-shadow: 6px 6px 0 #0b0c0e;\n}",
+          "lessons": [
+            {
+              "t": "Подключаем CSS и изучаем селекторы",
+              "d": "Стили можно подключить через <link>, а селекторы по тегу, классу и id выбирают нужные элементы.",
+              "p": "Подключи style.css к странице и задай цвет фона и шрифт для body."
+            },
+            {
+              "t": "Каскад, наследование и специфичность",
+              "d": "Если свойства конфликтуют, браузер выбирает правило по специфичности и порядку — понимание каскада избавляет от «борьбы с CSS».",
+              "p": "Создай два правила для одного элемента и объясни, какое победит и почему."
+            },
+            {
+              "t": "Блочная модель: margin, padding, border",
+              "d": "Каждый элемент — коробка из контента, внутренних отступов, рамки и внешних отступов; box-sizing унифицирует расчёты.",
+              "p": "Собери карточку с padding, рамкой и тенью, проверь её размеры в DevTools."
+            }
+          ]
+        },
+        {
+          "title": "Раскладка и адаптивность",
+          "code": ".catalog {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 24px;\n}\n\n@media (max-width: 768px) {\n  .catalog { grid-template-columns: 1fr; }\n}",
+          "lessons": [
+            {
+              "t": "Flexbox: выравниваем элементы",
+              "d": "Flexbox управляет направлением, выравниванием и переносами внутри контейнера — идеален для меню, кнопок и карточек.",
+              "p": "Сделай шапку сайта: логотип слева, меню справа, всё выровнено по центру."
+            },
+            {
+              "t": "CSS Grid: сетки для страниц",
+              "d": "Grid задаёт строки и колонки одновременно, а auto-fit и minmax помогают строить резиновые сетки без лишних медиазапросов.",
+              "p": "Собери сетку каталога из трёх колонок, которая на планшете становится двумя."
+            },
+            {
+              "t": "Медиазапросы и мобильная версия",
+              "d": "Mobile-first подход начинает с узкого экрана, а медиазапросы добавляют усложнения для планшетов и десктопа.",
+              "p": "Сделай лендинг удобным на ширине 375px: проверь отступы, шрифты и кнопки."
+            }
+          ]
+        },
+        {
+          "title": "Стиль и движение",
+          "code": ".btn {\n  transition: transform .25s ease, background-color .25s ease;\n}\n\n.btn:hover {\n  transform: translateY(-3px);\n  background: #ccff3f;\n}\n\n@keyframes float {\n  50% { transform: translateY(-8px); }\n}",
+          "lessons": [
+            {
+              "t": "Типографика, цвет и переменные",
+              "d": "CSS-переменные хранят палитру и ритм, а продуманная типографика делает интерфейс понятным и выразительным.",
+              "p": "Заведи :root с тремя цветами и шрифтами, примени их к своему лендингу."
+            },
+            {
+              "t": "Переходы, трансформации и анимации",
+              "d": "transition отвечает за плавность, transform — за движение и поворот, @keyframes — за сценарии из нескольких шагов.",
+              "p": "Добавь кнопке hover-эффект с подъёмом и изменением цвета, а карточке — плавную тень."
+            },
+            {
+              "t": "Собираем адаптивный лендинг",
+              "d": "Соединяем сетку, типографику и анимации в единый сайт и проверяем его на разных экранах.",
+              "p": "Доведи лендинг «Зерно» до финала: добавь адаптив, состояния кнопок и анимацию появления."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Селекторы и каскад",
+          "lesson": 0,
+          "index": 0,
+          "title": "Подключаем CSS и изучаем селекторы",
+          "desc": "Стили можно подключить через <link>, а селекторы по тегу, классу и id выбирают нужные элементы.",
+          "practice": "Подключи style.css к странице и задай цвет фона и шрифт для body.",
+          "code": "* { box-sizing: border-box; }\n\n.card {\n  max-width: 360px;\n  padding: 24px;\n  border: 1.5px solid #0b0c0e;\n  border-radius: 24px;\n  background: #fffdf8;\n  box-shadow: 6px 6px 0 #0b0c0e;\n}"
+        },
+        {
+          "module": 0,
+          "module_title": "Селекторы и каскад",
+          "lesson": 1,
+          "index": 1,
+          "title": "Каскад, наследование и специфичность",
+          "desc": "Если свойства конфликтуют, браузер выбирает правило по специфичности и порядку — понимание каскада избавляет от «борьбы с CSS».",
+          "practice": "Создай два правила для одного элемента и объясни, какое победит и почему.",
+          "code": "* { box-sizing: border-box; }\n\n.card {\n  max-width: 360px;\n  padding: 24px;\n  border: 1.5px solid #0b0c0e;\n  border-radius: 24px;\n  background: #fffdf8;\n  box-shadow: 6px 6px 0 #0b0c0e;\n}"
+        },
+        {
+          "module": 0,
+          "module_title": "Селекторы и каскад",
+          "lesson": 2,
+          "index": 2,
+          "title": "Блочная модель: margin, padding, border",
+          "desc": "Каждый элемент — коробка из контента, внутренних отступов, рамки и внешних отступов; box-sizing унифицирует расчёты.",
+          "practice": "Собери карточку с padding, рамкой и тенью, проверь её размеры в DevTools.",
+          "code": "* { box-sizing: border-box; }\n\n.card {\n  max-width: 360px;\n  padding: 24px;\n  border: 1.5px solid #0b0c0e;\n  border-radius: 24px;\n  background: #fffdf8;\n  box-shadow: 6px 6px 0 #0b0c0e;\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Раскладка и адаптивность",
+          "lesson": 0,
+          "index": 3,
+          "title": "Flexbox: выравниваем элементы",
+          "desc": "Flexbox управляет направлением, выравниванием и переносами внутри контейнера — идеален для меню, кнопок и карточек.",
+          "practice": "Сделай шапку сайта: логотип слева, меню справа, всё выровнено по центру.",
+          "code": ".catalog {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 24px;\n}\n\n@media (max-width: 768px) {\n  .catalog { grid-template-columns: 1fr; }\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Раскладка и адаптивность",
+          "lesson": 1,
+          "index": 4,
+          "title": "CSS Grid: сетки для страниц",
+          "desc": "Grid задаёт строки и колонки одновременно, а auto-fit и minmax помогают строить резиновые сетки без лишних медиазапросов.",
+          "practice": "Собери сетку каталога из трёх колонок, которая на планшете становится двумя.",
+          "code": ".catalog {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 24px;\n}\n\n@media (max-width: 768px) {\n  .catalog { grid-template-columns: 1fr; }\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Раскладка и адаптивность",
+          "lesson": 2,
+          "index": 5,
+          "title": "Медиазапросы и мобильная версия",
+          "desc": "Mobile-first подход начинает с узкого экрана, а медиазапросы добавляют усложнения для планшетов и десктопа.",
+          "practice": "Сделай лендинг удобным на ширине 375px: проверь отступы, шрифты и кнопки.",
+          "code": ".catalog {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 24px;\n}\n\n@media (max-width: 768px) {\n  .catalog { grid-template-columns: 1fr; }\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Стиль и движение",
+          "lesson": 0,
+          "index": 6,
+          "title": "Типографика, цвет и переменные",
+          "desc": "CSS-переменные хранят палитру и ритм, а продуманная типографика делает интерфейс понятным и выразительным.",
+          "practice": "Заведи :root с тремя цветами и шрифтами, примени их к своему лендингу.",
+          "code": ".btn {\n  transition: transform .25s ease, background-color .25s ease;\n}\n\n.btn:hover {\n  transform: translateY(-3px);\n  background: #ccff3f;\n}\n\n@keyframes float {\n  50% { transform: translateY(-8px); }\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Стиль и движение",
+          "lesson": 1,
+          "index": 7,
+          "title": "Переходы, трансформации и анимации",
+          "desc": "transition отвечает за плавность, transform — за движение и поворот, @keyframes — за сценарии из нескольких шагов.",
+          "practice": "Добавь кнопке hover-эффект с подъёмом и изменением цвета, а карточке — плавную тень.",
+          "code": ".btn {\n  transition: transform .25s ease, background-color .25s ease;\n}\n\n.btn:hover {\n  transform: translateY(-3px);\n  background: #ccff3f;\n}\n\n@keyframes float {\n  50% { transform: translateY(-8px); }\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Стиль и движение",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем адаптивный лендинг",
+          "desc": "Соединяем сетку, типографику и анимации в единый сайт и проверяем его на разных экранах.",
+          "practice": "Доведи лендинг «Зерно» до финала: добавь адаптив, состояния кнопок и анимацию появления.",
+          "code": ".btn {\n  transition: transform .25s ease, background-color .25s ease;\n}\n\n.btn:hover {\n  transform: translateY(-3px);\n  background: #ccff3f;\n}\n\n@keyframes float {\n  50% { transform: translateY(-8px); }\n}"
+        }
+      ],
+      "short": "CSS: вёрстка",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса CSS: вёрстка и анимации\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"400\" height=\"230\" fill=\"#4f63ff\"/>\n    <circle cx=\"352\" cy=\"36\" r=\"104\" fill=\"#8c9bff\" opacity=\".65\"/>\n    <circle cx=\"42\" cy=\"214\" r=\"70\" fill=\"#ccff3f\"/>\n    <text x=\"-4\" y=\"206\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"800\" font-size=\"164\" fill=\"#fffdf8\">{</text>\n    <text x=\"324\" y=\"206\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"800\" font-size=\"164\" fill=\"#fffdf8\">}</text>\n    <g transform=\"rotate(-8 226 128)\"><rect x=\"152\" y=\"82\" width=\"150\" height=\"92\" rx=\"22\" fill=\"#ccff3f\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/></g>\n    <g transform=\"rotate(5 214 118)\">\n      <rect x=\"138\" y=\"60\" width=\"154\" height=\"116\" rx=\"22\" fill=\"#fffdf8\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"160\" cy=\"84\" r=\"10\" fill=\"#ff5ca8\"/>\n      <rect x=\"180\" y=\"76\" width=\"66\" height=\"14\" rx=\"7\" fill=\"#0b0c0e\"/>\n      <rect x=\"156\" y=\"104\" width=\"118\" height=\"9\" rx=\"4.5\" fill=\"#0b0c0e\" opacity=\".22\"/>\n      <rect x=\"156\" y=\"122\" width=\"86\" height=\"9\" rx=\"4.5\" fill=\"#0b0c0e\" opacity=\".22\"/>\n      <rect x=\"156\" y=\"144\" width=\"70\" height=\"20\" rx=\"10\" fill=\"#4f63ff\"/>\n      <rect x=\"234\" y=\"144\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#ff7b54\"/>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "javascript",
+      "num": "03",
+      "title": "JavaScript: оживляем интерфейс",
+      "category": "Frontend",
+      "price": 249,
+      "level": "Новичок",
+      "hours": 9,
+      "accent": "#ffd43b",
+      "accent_ink": "#0b0c0e",
+      "popular": 100,
+      "rank": 1,
+      "desc": "Оживишь страницы: переменные, функции, DOM, события и первая логика на JavaScript — от кнопок до интерактивного квиза.",
+      "lead": "JavaScript превращает статичную вёрстку в интерфейс, который реагирует на пользователя. Пройдёшь путь от синтаксиса до работы с DOM и соберёшь интерактивный квиз.",
+      "tags": [
+        "javascript",
+        "js",
+        "dom",
+        "frontend",
+        "логика",
+        "квиз"
+      ],
+      "outcomes": [
+        "Писать чистый код с переменными, условиями и циклами",
+        "Работать с массивами, объектами и функциями",
+        "Находить элементы страницы и менять их через DOM",
+        "Обрабатывать клики, ввод и события форм",
+        "Собрать интерактивный квиз с подсчётом очков"
+      ],
+      "project": {
+        "title": "Квиз «Насколько ты готов к IT?»",
+        "desc": "Соберёшь мини-приложение: вопросы, варианты ответов, подсчёт очков, результат и кнопка перезапуска."
+      },
+      "modules": [
+        {
+          "title": "Основы языка",
+          "code": "const skills = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (const skill of skills) {\n  console.log(\"Я учу \" + skill);\n}\n\nconst level = 18 < 20 ? \"студент\" : \"школьник\";",
+          "lessons": [
+            {
+              "t": "Переменные и типы данных",
+              "d": "let и const создают переменные, а string, number, boolean и null — базовые типы, с которыми работает программа.",
+              "p": "Создай переменные с именем, возрастом и флагом «учусь» и выведи их в консоль."
+            },
+            {
+              "t": "Условия: if, else и тернарный оператор",
+              "d": "Условия помогают программе выбирать ветку выполнения в зависимости от значения.",
+              "p": "Напиши проверку возраста: до 18 — «ученик», от 18 — «студент»."
+            },
+            {
+              "t": "Циклы и массивы",
+              "d": "Массивы хранят список значений, а for, for...of и методы вроде map помогают их перебирать.",
+              "p": "Дан массив [HTML, CSS, JS] — выведи каждый навык в консоль и собери строку через join."
+            }
+          ]
+        },
+        {
+          "title": "Функции, объекты и DOM",
+          "code": "const btn = document.querySelector(\".start-btn\");\nconst title = document.querySelector(\"h1\");\n\nbtn.addEventListener(\"click\", () => {\n  title.textContent = \"Поехали!\";\n  document.body.classList.add(\"is-started\");\n});",
+          "lessons": [
+            {
+              "t": "Функции и стрелочный синтаксис",
+              "d": "Функции принимают аргументы, возвращают результат и позволяют переиспользовать логику без копирования.",
+              "p": "Напиши функцию sum(a, b), которая возвращает сумму, и проверь её на трёх парах чисел."
+            },
+            {
+              "t": "Объекты и современный синтаксис",
+              "d": "Объект хранит свойства и методы, а деструктуризация и шаблонные строки делают код короче и читаемее.",
+              "p": "Опиши объект пользователя с именем и прогрессом, выведи строку «Аня прошла 3 урока»."
+            },
+            {
+              "t": "DOM: находим и меняем элементы",
+              "d": "document.querySelector выбирает элемент, а textContent, classList и style меняют его содержимое и вид.",
+              "p": "По клику на кнопку меняй заголовок h1 и добавляй карточке класс active."
+            }
+          ]
+        },
+        {
+          "title": "События и интерактивный квиз",
+          "code": "const quiz = [\n  { q: \"Что оживляет страницу?\", a: [\"HTML\", \"CSS\", \"JS\"], right: 2 },\n  { q: \"Где хранить список?\", a: [\"В массиве\", \"В теге\"], right: 0 }\n];\n\nlet score = 0;\nfunction answer(question, option) {\n  if (option === question.right) score += 1;\n}",
+          "lessons": [
+            {
+              "t": "События и формы",
+              "d": "addEventListener ловит клики, ввод и отправку формы, а preventDefault останавливает перезагрузку страницы.",
+              "p": "Сделай форму, которая при отправке выводит введённое имя в отдельный блок."
+            },
+            {
+              "t": "Храним состояние и считаем очки",
+              "d": "Массив вопросов, счётчик очков и текущий индекс — всё, что нужно для логики квиза.",
+              "p": "Опиши массив из трёх вопросов с вариантами и правильным ответом."
+            },
+            {
+              "t": "Собираем квиз до результата",
+              "d": "Объединяем вопросы, обработчики и подсчёт очков: показываем результат и даём пройти заново.",
+              "p": "Собери квиз целиком: старт, три вопроса, экран результата и кнопка «Пройти ещё раз»."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Основы языка",
+          "lesson": 0,
+          "index": 0,
+          "title": "Переменные и типы данных",
+          "desc": "let и const создают переменные, а string, number, boolean и null — базовые типы, с которыми работает программа.",
+          "practice": "Создай переменные с именем, возрастом и флагом «учусь» и выведи их в консоль.",
+          "code": "const skills = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (const skill of skills) {\n  console.log(\"Я учу \" + skill);\n}\n\nconst level = 18 < 20 ? \"студент\" : \"школьник\";"
+        },
+        {
+          "module": 0,
+          "module_title": "Основы языка",
+          "lesson": 1,
+          "index": 1,
+          "title": "Условия: if, else и тернарный оператор",
+          "desc": "Условия помогают программе выбирать ветку выполнения в зависимости от значения.",
+          "practice": "Напиши проверку возраста: до 18 — «ученик», от 18 — «студент».",
+          "code": "const skills = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (const skill of skills) {\n  console.log(\"Я учу \" + skill);\n}\n\nconst level = 18 < 20 ? \"студент\" : \"школьник\";"
+        },
+        {
+          "module": 0,
+          "module_title": "Основы языка",
+          "lesson": 2,
+          "index": 2,
+          "title": "Циклы и массивы",
+          "desc": "Массивы хранят список значений, а for, for...of и методы вроде map помогают их перебирать.",
+          "practice": "Дан массив [HTML, CSS, JS] — выведи каждый навык в консоль и собери строку через join.",
+          "code": "const skills = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (const skill of skills) {\n  console.log(\"Я учу \" + skill);\n}\n\nconst level = 18 < 20 ? \"студент\" : \"школьник\";"
+        },
+        {
+          "module": 1,
+          "module_title": "Функции, объекты и DOM",
+          "lesson": 0,
+          "index": 3,
+          "title": "Функции и стрелочный синтаксис",
+          "desc": "Функции принимают аргументы, возвращают результат и позволяют переиспользовать логику без копирования.",
+          "practice": "Напиши функцию sum(a, b), которая возвращает сумму, и проверь её на трёх парах чисел.",
+          "code": "const btn = document.querySelector(\".start-btn\");\nconst title = document.querySelector(\"h1\");\n\nbtn.addEventListener(\"click\", () => {\n  title.textContent = \"Поехали!\";\n  document.body.classList.add(\"is-started\");\n});"
+        },
+        {
+          "module": 1,
+          "module_title": "Функции, объекты и DOM",
+          "lesson": 1,
+          "index": 4,
+          "title": "Объекты и современный синтаксис",
+          "desc": "Объект хранит свойства и методы, а деструктуризация и шаблонные строки делают код короче и читаемее.",
+          "practice": "Опиши объект пользователя с именем и прогрессом, выведи строку «Аня прошла 3 урока».",
+          "code": "const btn = document.querySelector(\".start-btn\");\nconst title = document.querySelector(\"h1\");\n\nbtn.addEventListener(\"click\", () => {\n  title.textContent = \"Поехали!\";\n  document.body.classList.add(\"is-started\");\n});"
+        },
+        {
+          "module": 1,
+          "module_title": "Функции, объекты и DOM",
+          "lesson": 2,
+          "index": 5,
+          "title": "DOM: находим и меняем элементы",
+          "desc": "document.querySelector выбирает элемент, а textContent, classList и style меняют его содержимое и вид.",
+          "practice": "По клику на кнопку меняй заголовок h1 и добавляй карточке класс active.",
+          "code": "const btn = document.querySelector(\".start-btn\");\nconst title = document.querySelector(\"h1\");\n\nbtn.addEventListener(\"click\", () => {\n  title.textContent = \"Поехали!\";\n  document.body.classList.add(\"is-started\");\n});"
+        },
+        {
+          "module": 2,
+          "module_title": "События и интерактивный квиз",
+          "lesson": 0,
+          "index": 6,
+          "title": "События и формы",
+          "desc": "addEventListener ловит клики, ввод и отправку формы, а preventDefault останавливает перезагрузку страницы.",
+          "practice": "Сделай форму, которая при отправке выводит введённое имя в отдельный блок.",
+          "code": "const quiz = [\n  { q: \"Что оживляет страницу?\", a: [\"HTML\", \"CSS\", \"JS\"], right: 2 },\n  { q: \"Где хранить список?\", a: [\"В массиве\", \"В теге\"], right: 0 }\n];\n\nlet score = 0;\nfunction answer(question, option) {\n  if (option === question.right) score += 1;\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "События и интерактивный квиз",
+          "lesson": 1,
+          "index": 7,
+          "title": "Храним состояние и считаем очки",
+          "desc": "Массив вопросов, счётчик очков и текущий индекс — всё, что нужно для логики квиза.",
+          "practice": "Опиши массив из трёх вопросов с вариантами и правильным ответом.",
+          "code": "const quiz = [\n  { q: \"Что оживляет страницу?\", a: [\"HTML\", \"CSS\", \"JS\"], right: 2 },\n  { q: \"Где хранить список?\", a: [\"В массиве\", \"В теге\"], right: 0 }\n];\n\nlet score = 0;\nfunction answer(question, option) {\n  if (option === question.right) score += 1;\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "События и интерактивный квиз",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем квиз до результата",
+          "desc": "Объединяем вопросы, обработчики и подсчёт очков: показываем результат и даём пройти заново.",
+          "practice": "Собери квиз целиком: старт, три вопроса, экран результата и кнопка «Пройти ещё раз».",
+          "code": "const quiz = [\n  { q: \"Что оживляет страницу?\", a: [\"HTML\", \"CSS\", \"JS\"], right: 2 },\n  { q: \"Где хранить список?\", a: [\"В массиве\", \"В теге\"], right: 0 }\n];\n\nlet score = 0;\nfunction answer(question, option) {\n  if (option === question.right) score += 1;\n}"
+        }
+      ],
+      "short": "JavaScript",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса JavaScript: оживляем интерфейс\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs><pattern id=\"javascript-dots\" width=\"15\" height=\"15\" patternUnits=\"userSpaceOnUse\"><circle cx=\"2\" cy=\"2\" r=\"1.6\" fill=\"#0b0c0e\" opacity=\".22\"/></pattern></defs>\n    <rect width=\"400\" height=\"230\" fill=\"#ffd43b\"/>\n    <rect width=\"180\" height=\"230\" fill=\"url(#javascript-dots)\"/>\n    <circle cx=\"76\" cy=\"200\" r=\"72\" fill=\"#fff0a6\"/>\n    <text x=\"16\" y=\"216\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"900\" font-size=\"114\" fill=\"#0b0c0e\" letter-spacing=\"-6\">JS</text>\n    <g transform=\"rotate(3 278 128)\">\n      <rect x=\"172\" y=\"44\" width=\"216\" height=\"170\" rx=\"16\" fill=\"#14151a\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"192\" cy=\"62\" r=\"4.5\" fill=\"#ff6b4a\"/><circle cx=\"207\" cy=\"62\" r=\"4.5\" fill=\"#ffd43b\"/><circle cx=\"222\" cy=\"62\" r=\"4.5\" fill=\"#12b886\"/>\n      <text x=\"188\" y=\"98\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#fffdf8\"><tspan fill=\"#ff7ab8\">const</tspan> future =</text>\n      <text x=\"200\" y=\"118\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#ccff3f\">() =&gt; \"IT\";</text>\n      <text x=\"188\" y=\"143\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#fffdf8\"><tspan fill=\"#61dafb\">while</tspan> (learn) {</text>\n      <text x=\"200\" y=\"163\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#fffdf8\">build();</text>\n      <text x=\"188\" y=\"183\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#fffdf8\">}</text>\n      <rect x=\"188\" y=\"191\" width=\"9\" height=\"4\" fill=\"#ccff3f\"/>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "git-github",
+      "num": "04",
+      "title": "Git и GitHub: код под контролем",
+      "category": "Инструменты",
+      "price": 299,
+      "level": "Новичок",
+      "hours": 6,
+      "accent": "#7c5cff",
+      "accent_ink": "#ffffff",
+      "popular": 92,
+      "rank": 6,
+      "desc": "Наведёшь порядок в коде: коммиты, ветки, Pull Request, GitHub Pages и работа в команде без страха что-то сломать.",
+      "lead": "Git — это машина времени для твоего кода, а GitHub — место, где проекты живут, обсуждаются и публикуются. Научишься вести историю изменений, работать с ветками и выложишь первый сайт на GitHub Pages.",
+      "tags": [
+        "git",
+        "github",
+        "github pages",
+        "ветки",
+        "коммиты",
+        "pull request",
+        "инструменты"
+      ],
+      "outcomes": [
+        "Понимать, зачем нужен контроль версий",
+        "Делать осмысленные коммиты и читать историю",
+        "Работать с ветками и разрешать конфликты",
+        "Открывать Pull Request и проходить ревью",
+        "Публиковать проект на GitHub Pages"
+      ],
+      "project": {
+        "title": "Репозиторий-портфолио с Pull Request",
+        "desc": "Создашь репозиторий, проведёшь изменения через ветку и Pull Request, оформишь README и опубликуешь страницу проекта на GitHub Pages."
+      },
+      "modules": [
+        {
+          "title": "Git как машина времени",
+          "code": "git init\n\ngit add index.html\ngit commit -m \"feat: add landing page\"\n\ngit log --oneline\ngit diff\ngit restore index.html",
+          "lessons": [
+            {
+              "t": "Зачем нужен Git и как он работает",
+              "d": "Git сохраняет снимки проекта, поэтому всегда можно вернуться к рабочей версии и понять, что изменилось.",
+              "p": "Установи Git, открой терминал и проверь версию командой git --version."
+            },
+            {
+              "t": "Репозиторий и первые коммиты",
+              "d": "git init создаёт репозиторий, git add готовит изменения, а git commit фиксирует их с понятным сообщением.",
+              "p": "Инициализируй репозиторий в папке проекта, добавь index.html и сделай первый коммит."
+            },
+            {
+              "t": "История изменений и откат",
+              "d": "git log и git diff показывают историю и различия, а git restore помогает безопасно отменить правки.",
+              "p": "Измени файл, посмотри разницу через git diff и верни прошлую версию через git restore."
+            }
+          ]
+        },
+        {
+          "title": "Ветки и GitHub",
+          "code": "git branch feature/hero\ngit switch feature/hero\n\ngit add .\ngit commit -m \"feat: add hero section\"\ngit push -u origin feature/hero",
+          "lessons": [
+            {
+              "t": "Ветки: параллельные версии проекта",
+              "d": "Ветка — это отдельная линия изменений; main остаётся стабильной, а эксперименты идут в feature-ветке.",
+              "p": "Создай ветку feature/hero, внеси правку и вернись в main — убедись, что изменения не пропали."
+            },
+            {
+              "t": "GitHub: удалённый репозиторий",
+              "d": "git remote, git push и git pull синхронизируют локальный проект с GitHub, где его видит команда.",
+              "p": "Создай репозиторий на GitHub, свяжи его с локальным через git remote add origin и отправь коммиты."
+            },
+            {
+              "t": "Клонирование и совместная работа",
+              "d": "git clone получает проект целиком, а fork и upstream позволяют работать с чужими репозиториями.",
+              "p": "Клонируй свой репозиторий в другую папку, измени README и отправь изменение обратно."
+            }
+          ]
+        },
+        {
+          "title": "Командный workflow и публикация",
+          "code": "git switch main\ngit pull origin main\ngit merge feature/hero\n\n# Конфликт решается в редакторе:\n# <<<<<<< HEAD ... ======= ... >>>>>>> feature/hero\n\ngit add index.html\ngit commit -m \"merge: resolve hero conflict\"",
+          "lessons": [
+            {
+              "t": "Pull Request и код-ревью",
+              "d": "Pull Request показывает разницу веток, позволяет обсудить изменения и безопасно влить их в main.",
+              "p": "Открой Pull Request из feature-ветки в main, опиши изменения и влей его после проверки."
+            },
+            {
+              "t": "Конфликты и хорошие сообщения коммитов",
+              "d": "Конфликт возникает, когда две ветки меняют одни строки; его решают вручную, а понятные коммиты упрощают ревью.",
+              "p": "Смоделируй конфликт в двух ветках, разреши его и сделай коммит в стиле feat / fix / docs."
+            },
+            {
+              "t": "GitHub Pages и портфолио",
+              "d": "Ветка main и папка с сайтом превращают репозиторий в публичную страницу, а README — в визитку проекта.",
+              "p": "Включи GitHub Pages в настройках репозитория, оформи README со скриншотом и проверь ссылку."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Git как машина времени",
+          "lesson": 0,
+          "index": 0,
+          "title": "Зачем нужен Git и как он работает",
+          "desc": "Git сохраняет снимки проекта, поэтому всегда можно вернуться к рабочей версии и понять, что изменилось.",
+          "practice": "Установи Git, открой терминал и проверь версию командой git --version.",
+          "code": "git init\n\ngit add index.html\ngit commit -m \"feat: add landing page\"\n\ngit log --oneline\ngit diff\ngit restore index.html"
+        },
+        {
+          "module": 0,
+          "module_title": "Git как машина времени",
+          "lesson": 1,
+          "index": 1,
+          "title": "Репозиторий и первые коммиты",
+          "desc": "git init создаёт репозиторий, git add готовит изменения, а git commit фиксирует их с понятным сообщением.",
+          "practice": "Инициализируй репозиторий в папке проекта, добавь index.html и сделай первый коммит.",
+          "code": "git init\n\ngit add index.html\ngit commit -m \"feat: add landing page\"\n\ngit log --oneline\ngit diff\ngit restore index.html"
+        },
+        {
+          "module": 0,
+          "module_title": "Git как машина времени",
+          "lesson": 2,
+          "index": 2,
+          "title": "История изменений и откат",
+          "desc": "git log и git diff показывают историю и различия, а git restore помогает безопасно отменить правки.",
+          "practice": "Измени файл, посмотри разницу через git diff и верни прошлую версию через git restore.",
+          "code": "git init\n\ngit add index.html\ngit commit -m \"feat: add landing page\"\n\ngit log --oneline\ngit diff\ngit restore index.html"
+        },
+        {
+          "module": 1,
+          "module_title": "Ветки и GitHub",
+          "lesson": 0,
+          "index": 3,
+          "title": "Ветки: параллельные версии проекта",
+          "desc": "Ветка — это отдельная линия изменений; main остаётся стабильной, а эксперименты идут в feature-ветке.",
+          "practice": "Создай ветку feature/hero, внеси правку и вернись в main — убедись, что изменения не пропали.",
+          "code": "git branch feature/hero\ngit switch feature/hero\n\ngit add .\ngit commit -m \"feat: add hero section\"\ngit push -u origin feature/hero"
+        },
+        {
+          "module": 1,
+          "module_title": "Ветки и GitHub",
+          "lesson": 1,
+          "index": 4,
+          "title": "GitHub: удалённый репозиторий",
+          "desc": "git remote, git push и git pull синхронизируют локальный проект с GitHub, где его видит команда.",
+          "practice": "Создай репозиторий на GitHub, свяжи его с локальным через git remote add origin и отправь коммиты.",
+          "code": "git branch feature/hero\ngit switch feature/hero\n\ngit add .\ngit commit -m \"feat: add hero section\"\ngit push -u origin feature/hero"
+        },
+        {
+          "module": 1,
+          "module_title": "Ветки и GitHub",
+          "lesson": 2,
+          "index": 5,
+          "title": "Клонирование и совместная работа",
+          "desc": "git clone получает проект целиком, а fork и upstream позволяют работать с чужими репозиториями.",
+          "practice": "Клонируй свой репозиторий в другую папку, измени README и отправь изменение обратно.",
+          "code": "git branch feature/hero\ngit switch feature/hero\n\ngit add .\ngit commit -m \"feat: add hero section\"\ngit push -u origin feature/hero"
+        },
+        {
+          "module": 2,
+          "module_title": "Командный workflow и публикация",
+          "lesson": 0,
+          "index": 6,
+          "title": "Pull Request и код-ревью",
+          "desc": "Pull Request показывает разницу веток, позволяет обсудить изменения и безопасно влить их в main.",
+          "practice": "Открой Pull Request из feature-ветки в main, опиши изменения и влей его после проверки.",
+          "code": "git switch main\ngit pull origin main\ngit merge feature/hero\n\n# Конфликт решается в редакторе:\n# <<<<<<< HEAD ... ======= ... >>>>>>> feature/hero\n\ngit add index.html\ngit commit -m \"merge: resolve hero conflict\""
+        },
+        {
+          "module": 2,
+          "module_title": "Командный workflow и публикация",
+          "lesson": 1,
+          "index": 7,
+          "title": "Конфликты и хорошие сообщения коммитов",
+          "desc": "Конфликт возникает, когда две ветки меняют одни строки; его решают вручную, а понятные коммиты упрощают ревью.",
+          "practice": "Смоделируй конфликт в двух ветках, разреши его и сделай коммит в стиле feat / fix / docs.",
+          "code": "git switch main\ngit pull origin main\ngit merge feature/hero\n\n# Конфликт решается в редакторе:\n# <<<<<<< HEAD ... ======= ... >>>>>>> feature/hero\n\ngit add index.html\ngit commit -m \"merge: resolve hero conflict\""
+        },
+        {
+          "module": 2,
+          "module_title": "Командный workflow и публикация",
+          "lesson": 2,
+          "index": 8,
+          "title": "GitHub Pages и портфолио",
+          "desc": "Ветка main и папка с сайтом превращают репозиторий в публичную страницу, а README — в визитку проекта.",
+          "practice": "Включи GitHub Pages в настройках репозитория, оформи README со скриншотом и проверь ссылку.",
+          "code": "git switch main\ngit pull origin main\ngit merge feature/hero\n\n# Конфликт решается в редакторе:\n# <<<<<<< HEAD ... ======= ... >>>>>>> feature/hero\n\ngit add index.html\ngit commit -m \"merge: resolve hero conflict\""
+        }
+      ],
+      "short": "Git и GitHub",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса Git и GitHub: код под контролем\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"400\" height=\"230\" fill=\"#181322\"/>\n    <circle cx=\"322\" cy=\"116\" r=\"128\" fill=\"#7c5cff\" opacity=\".28\"/>\n    <circle cx=\"52\" cy=\"28\" r=\"72\" fill=\"#7c5cff\" opacity=\".2\"/>\n    <g fill=\"none\" stroke-linecap=\"round\">\n      <path d=\"M88 34V208\" stroke=\"#ccff3f\" stroke-width=\"5\"/>\n      <path d=\"M88 112C142 112 148 68 196 68V148C148 148 142 172 88 172\" stroke=\"#61dafb\" stroke-width=\"5\"/>\n    </g>\n    <g stroke=\"#181322\" stroke-width=\"5\">\n      <circle cx=\"88\" cy=\"58\" r=\"10\" fill=\"#ccff3f\"/><circle cx=\"88\" cy=\"112\" r=\"10\" fill=\"#ccff3f\"/>\n      <circle cx=\"88\" cy=\"172\" r=\"10\" fill=\"#ccff3f\"/><circle cx=\"88\" cy=\"206\" r=\"8\" fill=\"#fffdf8\"/>\n      <circle cx=\"196\" cy=\"68\" r=\"9\" fill=\"#61dafb\"/><circle cx=\"196\" cy=\"148\" r=\"9\" fill=\"#61dafb\"/>\n    </g>\n    <rect x=\"22\" y=\"148\" width=\"76\" height=\"24\" rx=\"12\" fill=\"#ccff3f\"/>\n    <text x=\"38\" y=\"164\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"12\" fill=\"#0b0c0e\">main</text>\n    <rect x=\"210\" y=\"42\" width=\"100\" height=\"24\" rx=\"12\" fill=\"#61dafb\"/>\n    <text x=\"224\" y=\"58\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"12\" fill=\"#0b0c0e\">feature</text>\n    <g transform=\"rotate(4 310 166)\">\n      <rect x=\"236\" y=\"128\" width=\"140\" height=\"78\" rx=\"16\" fill=\"#fffdf8\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"258\" cy=\"151\" r=\"9\" fill=\"#7c5cff\"/>\n      <path d=\"M254 151l3 3 6-7\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"274\" y=\"155\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"13\" fill=\"#0b0c0e\">git push</text>\n      <text x=\"250\" y=\"177\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"10.5\" fill=\"#0b0c0e\" opacity=\".62\">Everything up-to-date</text>\n      <rect x=\"250\" y=\"185\" width=\"58\" height=\"6\" rx=\"3\" fill=\"#12b886\"/>\n    </g>\n    <g transform=\"rotate(-6 330 104)\">\n      <rect x=\"290\" y=\"90\" width=\"78\" height=\"28\" rx=\"14\" fill=\"#ff6b4a\"/>\n      <text x=\"306\" y=\"108\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"12\" fill=\"#0b0c0e\">PR #10</text>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "python",
+      "num": "05",
+      "title": "Python для начинающих",
+      "category": "Python",
+      "price": 349,
+      "level": "Новичок",
+      "hours": 10,
+      "accent": "#3776ab",
+      "accent_ink": "#ffffff",
+      "popular": 98,
+      "rank": 3,
+      "desc": "Первый язык для настоящего программирования: синтаксис, функции, коллекции, файлы и автоматизация рутины.",
+      "lead": "Python читается почти как английский, но на нём пишут ботов, сервисы и нейросети. Освоишь базу языка, научишься решать задачи и соберёшь консольный трекер привычек.",
+      "tags": [
+        "python",
+        "программирование",
+        "основы",
+        "файлы",
+        "json",
+        "backend"
+      ],
+      "outcomes": [
+        "Писать программы с переменными, условиями и циклами",
+        "Работать со списками, словарями и строками",
+        "Создавать функции и разбивать код на модули",
+        "Читать и записывать файлы, работать с JSON",
+        "Собрать трекер привычек с сохранением данных"
+      ],
+      "project": {
+        "title": "Трекер привычек в консоли",
+        "desc": "Программа спрашивает привычки, отмечает выполненные за день, хранит историю в JSON и показывает статистику."
+      },
+      "modules": [
+        {
+          "title": "Синтаксис без страха",
+          "code": "name = input(\"Как тебя зовут? \")\nlevel = int(input(\"Сколько часов учился сегодня? \"))\n\nif level >= 2:\n    print(f\"{name}, отличный темп!\")\nelse:\n    print(f\"{name}, даже 15 минут — уже шаг вперёд.\")",
+          "lessons": [
+            {
+              "t": "Первая программа и переменные",
+              "d": "print выводит текст, input спрашивает пользователя, а переменные хранят значения разных типов.",
+              "p": "Напиши программу, которая спрашивает имя и печатает «Привет, имя!»."
+            },
+            {
+              "t": "Числа, строки и f-строки",
+              "d": "Python умеет считать, форматировать строки и превращать типы; f-строки делают вывод аккуратным.",
+              "p": "Посчитай, сколько часов в 3 неделях, и выведи результат красивой f-строкой."
+            },
+            {
+              "t": "Условия и циклы",
+              "d": "if/elif/else добавляют ветвление, а for и while повторяют действия, пока условие истинно.",
+              "p": "Напиши игру «Угадай число»: программа подсказывает «больше» или «меньше»."
+            }
+          ]
+        },
+        {
+          "title": "Коллекции и функции",
+          "code": "def average(scores: list[float]) -> float:\n    return sum(scores) / len(scores)\n\nprogress = {\"HTML\": 100, \"CSS\": 70, \"Python\": 25}\ntotal = sum(progress.values())\nprint(average([4, 5, 3, 5]))",
+          "lessons": [
+            {
+              "t": "Списки и кортежи",
+              "d": "Список хранит изменяемую последовательность, а кортеж — фиксированный набор значений.",
+              "p": "Создай список дел, добавь два пункта, удали один и выведи количество оставшихся."
+            },
+            {
+              "t": "Словари и множества",
+              "d": "Словарь хранит пары ключ-значение, а множество — уникальные элементы и быстрые проверки.",
+              "p": "Собери словарь с ценами трёх курсов и посчитай их общую стоимость через sum."
+            },
+            {
+              "t": "Функции и модули",
+              "d": "def выносит логику в переиспользуемый блок, а модули помогают навести порядок в проекте.",
+              "p": "Напиши функцию average(scores), которая возвращает средний балл, и импортируй её в основной файл."
+            }
+          ]
+        },
+        {
+          "title": "Файлы и первый проект",
+          "code": "import json\n\nwith open(\"habits.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump({\"read\": [1, 1, 0, 1]}, f, ensure_ascii=False, indent=2)\n\nwith open(\"habits.json\", encoding=\"utf-8\") as f:\n    habits = json.load(f)",
+          "lessons": [
+            {
+              "t": "Работа с файлами и JSON",
+              "d": "open читает и записывает файлы, а модуль json превращает словари и списки в понятный формат хранения.",
+              "p": "Сохрани список задач в tasks.json и прочитай его обратно в программу."
+            },
+            {
+              "t": "Ошибки и исключения",
+              "d": "try/except перехватывает ошибки, чтобы программа не падала от неверного ввода пользователя.",
+              "p": "Оберни ввод числа в try/except и попроси повторить ввод при ошибке."
+            },
+            {
+              "t": "Собираем трекер привычек",
+              "d": "Соединяем ввод, условия, словари и JSON в небольшое приложение с меню и статистикой.",
+              "p": "Добавь команды «добавить привычку», «отметить день» и «показать прогресс» в трекер."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Синтаксис без страха",
+          "lesson": 0,
+          "index": 0,
+          "title": "Первая программа и переменные",
+          "desc": "print выводит текст, input спрашивает пользователя, а переменные хранят значения разных типов.",
+          "practice": "Напиши программу, которая спрашивает имя и печатает «Привет, имя!».",
+          "code": "name = input(\"Как тебя зовут? \")\nlevel = int(input(\"Сколько часов учился сегодня? \"))\n\nif level >= 2:\n    print(f\"{name}, отличный темп!\")\nelse:\n    print(f\"{name}, даже 15 минут — уже шаг вперёд.\")"
+        },
+        {
+          "module": 0,
+          "module_title": "Синтаксис без страха",
+          "lesson": 1,
+          "index": 1,
+          "title": "Числа, строки и f-строки",
+          "desc": "Python умеет считать, форматировать строки и превращать типы; f-строки делают вывод аккуратным.",
+          "practice": "Посчитай, сколько часов в 3 неделях, и выведи результат красивой f-строкой.",
+          "code": "name = input(\"Как тебя зовут? \")\nlevel = int(input(\"Сколько часов учился сегодня? \"))\n\nif level >= 2:\n    print(f\"{name}, отличный темп!\")\nelse:\n    print(f\"{name}, даже 15 минут — уже шаг вперёд.\")"
+        },
+        {
+          "module": 0,
+          "module_title": "Синтаксис без страха",
+          "lesson": 2,
+          "index": 2,
+          "title": "Условия и циклы",
+          "desc": "if/elif/else добавляют ветвление, а for и while повторяют действия, пока условие истинно.",
+          "practice": "Напиши игру «Угадай число»: программа подсказывает «больше» или «меньше».",
+          "code": "name = input(\"Как тебя зовут? \")\nlevel = int(input(\"Сколько часов учился сегодня? \"))\n\nif level >= 2:\n    print(f\"{name}, отличный темп!\")\nelse:\n    print(f\"{name}, даже 15 минут — уже шаг вперёд.\")"
+        },
+        {
+          "module": 1,
+          "module_title": "Коллекции и функции",
+          "lesson": 0,
+          "index": 3,
+          "title": "Списки и кортежи",
+          "desc": "Список хранит изменяемую последовательность, а кортеж — фиксированный набор значений.",
+          "practice": "Создай список дел, добавь два пункта, удали один и выведи количество оставшихся.",
+          "code": "def average(scores: list[float]) -> float:\n    return sum(scores) / len(scores)\n\nprogress = {\"HTML\": 100, \"CSS\": 70, \"Python\": 25}\ntotal = sum(progress.values())\nprint(average([4, 5, 3, 5]))"
+        },
+        {
+          "module": 1,
+          "module_title": "Коллекции и функции",
+          "lesson": 1,
+          "index": 4,
+          "title": "Словари и множества",
+          "desc": "Словарь хранит пары ключ-значение, а множество — уникальные элементы и быстрые проверки.",
+          "practice": "Собери словарь с ценами трёх курсов и посчитай их общую стоимость через sum.",
+          "code": "def average(scores: list[float]) -> float:\n    return sum(scores) / len(scores)\n\nprogress = {\"HTML\": 100, \"CSS\": 70, \"Python\": 25}\ntotal = sum(progress.values())\nprint(average([4, 5, 3, 5]))"
+        },
+        {
+          "module": 1,
+          "module_title": "Коллекции и функции",
+          "lesson": 2,
+          "index": 5,
+          "title": "Функции и модули",
+          "desc": "def выносит логику в переиспользуемый блок, а модули помогают навести порядок в проекте.",
+          "practice": "Напиши функцию average(scores), которая возвращает средний балл, и импортируй её в основной файл.",
+          "code": "def average(scores: list[float]) -> float:\n    return sum(scores) / len(scores)\n\nprogress = {\"HTML\": 100, \"CSS\": 70, \"Python\": 25}\ntotal = sum(progress.values())\nprint(average([4, 5, 3, 5]))"
+        },
+        {
+          "module": 2,
+          "module_title": "Файлы и первый проект",
+          "lesson": 0,
+          "index": 6,
+          "title": "Работа с файлами и JSON",
+          "desc": "open читает и записывает файлы, а модуль json превращает словари и списки в понятный формат хранения.",
+          "practice": "Сохрани список задач в tasks.json и прочитай его обратно в программу.",
+          "code": "import json\n\nwith open(\"habits.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump({\"read\": [1, 1, 0, 1]}, f, ensure_ascii=False, indent=2)\n\nwith open(\"habits.json\", encoding=\"utf-8\") as f:\n    habits = json.load(f)"
+        },
+        {
+          "module": 2,
+          "module_title": "Файлы и первый проект",
+          "lesson": 1,
+          "index": 7,
+          "title": "Ошибки и исключения",
+          "desc": "try/except перехватывает ошибки, чтобы программа не падала от неверного ввода пользователя.",
+          "practice": "Оберни ввод числа в try/except и попроси повторить ввод при ошибке.",
+          "code": "import json\n\nwith open(\"habits.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump({\"read\": [1, 1, 0, 1]}, f, ensure_ascii=False, indent=2)\n\nwith open(\"habits.json\", encoding=\"utf-8\") as f:\n    habits = json.load(f)"
+        },
+        {
+          "module": 2,
+          "module_title": "Файлы и первый проект",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем трекер привычек",
+          "desc": "Соединяем ввод, условия, словари и JSON в небольшое приложение с меню и статистикой.",
+          "practice": "Добавь команды «добавить привычку», «отметить день» и «показать прогресс» в трекер.",
+          "code": "import json\n\nwith open(\"habits.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump({\"read\": [1, 1, 0, 1]}, f, ensure_ascii=False, indent=2)\n\nwith open(\"habits.json\", encoding=\"utf-8\") as f:\n    habits = json.load(f)"
+        }
+      ],
+      "short": "Python для начинающих",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса Python для начинающих\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"400\" height=\"230\" fill=\"#3776ab\"/>\n    <circle cx=\"65\" cy=\"38\" r=\"110\" fill=\"#4f8cc9\" opacity=\".6\"/>\n    <circle cx=\"368\" cy=\"212\" r=\"90\" fill=\"#2a5d8c\"/>\n    <rect x=\"278\" y=\"96\" width=\"96\" height=\"96\" rx=\"28\" fill=\"#ffd43b\" transform=\"rotate(18 326 144)\"/>\n    <rect x=\"300\" y=\"118\" width=\"96\" height=\"96\" rx=\"28\" fill=\"#3776ab\" transform=\"rotate(18 348 166)\"/>\n    <text x=\"18\" y=\"204\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"900\" font-size=\"64\" fill=\"#ffd43b\">&gt;&gt;&gt;</text>\n    <g transform=\"rotate(-3 238 124)\">\n      <rect x=\"96\" y=\"46\" width=\"286\" height=\"164\" rx=\"16\" fill=\"#14151a\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"116\" cy=\"65\" r=\"4.5\" fill=\"#ff6b4a\"/><circle cx=\"131\" cy=\"65\" r=\"4.5\" fill=\"#ffd43b\"/><circle cx=\"146\" cy=\"65\" r=\"4.5\" fill=\"#12b886\"/>\n      <text x=\"114\" y=\"102\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#ffd43b\">&gt;&gt;&gt; <tspan fill=\"#fffdf8\">import future</tspan></text>\n      <text x=\"114\" y=\"128\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#ffd43b\">&gt;&gt;&gt; <tspan fill=\"#fffdf8\">future.learn(</tspan><tspan fill=\"#ccff3f\">\"Python\"</tspan><tspan fill=\"#fffdf8\">)</tspan></text>\n      <text x=\"114\" y=\"158\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"13\" fill=\"#61dafb\">Отличный старт!</text>\n      <rect x=\"114\" y=\"174\" width=\"72\" height=\"18\" rx=\"9\" fill=\"#3776ab\"/>\n      <text x=\"125\" y=\"187\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"10.5\" fill=\"#fffdf8\">def level():</text>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "python-bots",
+      "num": "06",
+      "title": "Python: Telegram-боты",
+      "category": "Python",
+      "price": 399,
+      "level": "Средний",
+      "hours": 9,
+      "accent": "#12b886",
+      "accent_ink": "#0b0c0e",
+      "popular": 88,
+      "rank": 8,
+      "desc": "Создашь своего Telegram-бота на Python: команды, кнопки, состояния, база данных и деплой на сервер.",
+      "lead": "Telegram-боты — быстрый способ сделать полезный сервис для себя и пользователей. Освоишь aiogram, научишься обрабатывать команды, строить сценарии с кнопками, хранить данные и запускать бота в продакшене.",
+      "tags": [
+        "python",
+        "telegram",
+        "боты",
+        "aiogram",
+        "sqlite",
+        "backend"
+      ],
+      "outcomes": [
+        "Создать бота через BotFather и безопасно хранить токен",
+        "Обрабатывать команды и сообщения на aiogram",
+        "Делать меню, inline-кнопки и пошаговые сценарии",
+        "Хранить пользователей и заявки в SQLite",
+        "Запустить бота на сервере с автоперезапуском"
+      ],
+      "project": {
+        "title": "Бот-помощник «Курсор»",
+        "desc": "Бот встречает пользователя меню, помогает выбрать направление, сохраняет заявку в SQLite и отправляет администратору уведомление."
+      },
+      "modules": [
+        {
+          "title": "Запуск бота",
+          "code": "from aiogram import Bot, Dispatcher\nfrom aiogram.filters import CommandStart\nfrom aiogram.types import Message\n\nbot = Bot(token=\"TOKEN_ИЗ_ПЕРЕМЕННОЙ_ОКРУЖЕНИЯ\")\ndp = Dispatcher()\n\n@dp.message(CommandStart())\nasync def start(message: Message):\n    await message.answer(\"Привет! Я бот КУРСОР.\")",
+          "lessons": [
+            {
+              "t": "Как работают Telegram-боты",
+              "d": "Бот — это программа, которая получает обновления от Telegram и отвечает на сообщения пользователей через API.",
+              "p": "Создай бота у @BotFather, сохрани токен в переменную окружения и не публикуй его в репозитории."
+            },
+            {
+              "t": "Первый бот на aiogram",
+              "d": "Bot и Dispatcher — основа приложения, а роутеры раскладывают обработчики по модулям.",
+              "p": "Запусти эхо-бота: на любое текстовое сообщение он отвечает тем же текстом."
+            },
+            {
+              "t": "Команды /start и /help",
+              "d": "Хендлеры команд срабатывают на /start, /help и другие команды, оформленные через Command или CommandStart.",
+              "p": "Добавь команды /start с приветствием и /help со списком возможностей бота."
+            }
+          ]
+        },
+        {
+          "title": "Кнопки и сценарии",
+          "code": "from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton\nfrom aiogram.fsm.state import State, StatesGroup\n\nclass Form(StatesGroup):\n    name = State()\n    course = State()\n\nmenu = InlineKeyboardMarkup(inline_keyboard=[[\n    InlineKeyboardButton(text=\"Python\", callback_data=\"course:python\"),\n    InlineKeyboardButton(text=\"SMM\", callback_data=\"course:smm\"),\n]])",
+          "lessons": [
+            {
+              "t": "Reply- и inline-клавиатуры",
+              "d": "ReplyKeyboardMarkup показывает кнопки под полем ввода, а InlineKeyboardMarkup привязывает действия к сообщению.",
+              "p": "Сделай меню из трёх кнопок: «Курсы», «Помощь», «Связаться»."
+            },
+            {
+              "t": "Состояния и пошаговые формы",
+              "d": "FSM хранит шаг диалога: так бот понимает, ждёт ли он имя, телефон или выбор курса.",
+              "p": "Собери форму заявки: имя → направление → подтверждение."
+            },
+            {
+              "t": "Валидация и понятные ответы",
+              "d": "Проверка ввода и аккуратные подсказки не дают пользователю застрять, а боту — упасть.",
+              "p": "Добавь проверку телефона в форме и сообщение об ошибке с примером формата."
+            }
+          ]
+        },
+        {
+          "title": "Данные и запуск в продакшене",
+          "code": "import sqlite3\n\nconn = sqlite3.connect(\"bot.db\")\nconn.execute(\"\"\"\nCREATE TABLE IF NOT EXISTS requests (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER,\n  name TEXT,\n  course TEXT\n)\n\"\"\")\nconn.commit()",
+          "lessons": [
+            {
+              "t": "SQLite: храним пользователей и заявки",
+              "d": "Лёгкая база SQLite хранит пользователей и заявки между перезапусками бота.",
+              "p": "Создай таблицу заявок с полями user_id, name, course, created_at и добавь тестовую запись."
+            },
+            {
+              "t": "Уведомления администратору и логи",
+              "d": "Бот может пересылать новые заявки администратору, а логи помогают увидеть ошибки и поведение пользователей.",
+              "p": "Отправь уведомление о новой заявке в указанный chat_id и запиши событие в лог."
+            },
+            {
+              "t": "Деплой и стабильная работа",
+              "d": "На сервере бот запускается как сервис, перезапускается после сбоев и хранит токены в переменных окружения.",
+              "p": "Подготовь systemd-сервис или процесс-менеджер для автозапуска бота и проверь перезапуск."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Запуск бота",
+          "lesson": 0,
+          "index": 0,
+          "title": "Как работают Telegram-боты",
+          "desc": "Бот — это программа, которая получает обновления от Telegram и отвечает на сообщения пользователей через API.",
+          "practice": "Создай бота у @BotFather, сохрани токен в переменную окружения и не публикуй его в репозитории.",
+          "code": "from aiogram import Bot, Dispatcher\nfrom aiogram.filters import CommandStart\nfrom aiogram.types import Message\n\nbot = Bot(token=\"TOKEN_ИЗ_ПЕРЕМЕННОЙ_ОКРУЖЕНИЯ\")\ndp = Dispatcher()\n\n@dp.message(CommandStart())\nasync def start(message: Message):\n    await message.answer(\"Привет! Я бот КУРСОР.\")"
+        },
+        {
+          "module": 0,
+          "module_title": "Запуск бота",
+          "lesson": 1,
+          "index": 1,
+          "title": "Первый бот на aiogram",
+          "desc": "Bot и Dispatcher — основа приложения, а роутеры раскладывают обработчики по модулям.",
+          "practice": "Запусти эхо-бота: на любое текстовое сообщение он отвечает тем же текстом.",
+          "code": "from aiogram import Bot, Dispatcher\nfrom aiogram.filters import CommandStart\nfrom aiogram.types import Message\n\nbot = Bot(token=\"TOKEN_ИЗ_ПЕРЕМЕННОЙ_ОКРУЖЕНИЯ\")\ndp = Dispatcher()\n\n@dp.message(CommandStart())\nasync def start(message: Message):\n    await message.answer(\"Привет! Я бот КУРСОР.\")"
+        },
+        {
+          "module": 0,
+          "module_title": "Запуск бота",
+          "lesson": 2,
+          "index": 2,
+          "title": "Команды /start и /help",
+          "desc": "Хендлеры команд срабатывают на /start, /help и другие команды, оформленные через Command или CommandStart.",
+          "practice": "Добавь команды /start с приветствием и /help со списком возможностей бота.",
+          "code": "from aiogram import Bot, Dispatcher\nfrom aiogram.filters import CommandStart\nfrom aiogram.types import Message\n\nbot = Bot(token=\"TOKEN_ИЗ_ПЕРЕМЕННОЙ_ОКРУЖЕНИЯ\")\ndp = Dispatcher()\n\n@dp.message(CommandStart())\nasync def start(message: Message):\n    await message.answer(\"Привет! Я бот КУРСОР.\")"
+        },
+        {
+          "module": 1,
+          "module_title": "Кнопки и сценарии",
+          "lesson": 0,
+          "index": 3,
+          "title": "Reply- и inline-клавиатуры",
+          "desc": "ReplyKeyboardMarkup показывает кнопки под полем ввода, а InlineKeyboardMarkup привязывает действия к сообщению.",
+          "practice": "Сделай меню из трёх кнопок: «Курсы», «Помощь», «Связаться».",
+          "code": "from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton\nfrom aiogram.fsm.state import State, StatesGroup\n\nclass Form(StatesGroup):\n    name = State()\n    course = State()\n\nmenu = InlineKeyboardMarkup(inline_keyboard=[[\n    InlineKeyboardButton(text=\"Python\", callback_data=\"course:python\"),\n    InlineKeyboardButton(text=\"SMM\", callback_data=\"course:smm\"),\n]])"
+        },
+        {
+          "module": 1,
+          "module_title": "Кнопки и сценарии",
+          "lesson": 1,
+          "index": 4,
+          "title": "Состояния и пошаговые формы",
+          "desc": "FSM хранит шаг диалога: так бот понимает, ждёт ли он имя, телефон или выбор курса.",
+          "practice": "Собери форму заявки: имя → направление → подтверждение.",
+          "code": "from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton\nfrom aiogram.fsm.state import State, StatesGroup\n\nclass Form(StatesGroup):\n    name = State()\n    course = State()\n\nmenu = InlineKeyboardMarkup(inline_keyboard=[[\n    InlineKeyboardButton(text=\"Python\", callback_data=\"course:python\"),\n    InlineKeyboardButton(text=\"SMM\", callback_data=\"course:smm\"),\n]])"
+        },
+        {
+          "module": 1,
+          "module_title": "Кнопки и сценарии",
+          "lesson": 2,
+          "index": 5,
+          "title": "Валидация и понятные ответы",
+          "desc": "Проверка ввода и аккуратные подсказки не дают пользователю застрять, а боту — упасть.",
+          "practice": "Добавь проверку телефона в форме и сообщение об ошибке с примером формата.",
+          "code": "from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton\nfrom aiogram.fsm.state import State, StatesGroup\n\nclass Form(StatesGroup):\n    name = State()\n    course = State()\n\nmenu = InlineKeyboardMarkup(inline_keyboard=[[\n    InlineKeyboardButton(text=\"Python\", callback_data=\"course:python\"),\n    InlineKeyboardButton(text=\"SMM\", callback_data=\"course:smm\"),\n]])"
+        },
+        {
+          "module": 2,
+          "module_title": "Данные и запуск в продакшене",
+          "lesson": 0,
+          "index": 6,
+          "title": "SQLite: храним пользователей и заявки",
+          "desc": "Лёгкая база SQLite хранит пользователей и заявки между перезапусками бота.",
+          "practice": "Создай таблицу заявок с полями user_id, name, course, created_at и добавь тестовую запись.",
+          "code": "import sqlite3\n\nconn = sqlite3.connect(\"bot.db\")\nconn.execute(\"\"\"\nCREATE TABLE IF NOT EXISTS requests (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER,\n  name TEXT,\n  course TEXT\n)\n\"\"\")\nconn.commit()"
+        },
+        {
+          "module": 2,
+          "module_title": "Данные и запуск в продакшене",
+          "lesson": 1,
+          "index": 7,
+          "title": "Уведомления администратору и логи",
+          "desc": "Бот может пересылать новые заявки администратору, а логи помогают увидеть ошибки и поведение пользователей.",
+          "practice": "Отправь уведомление о новой заявке в указанный chat_id и запиши событие в лог.",
+          "code": "import sqlite3\n\nconn = sqlite3.connect(\"bot.db\")\nconn.execute(\"\"\"\nCREATE TABLE IF NOT EXISTS requests (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER,\n  name TEXT,\n  course TEXT\n)\n\"\"\")\nconn.commit()"
+        },
+        {
+          "module": 2,
+          "module_title": "Данные и запуск в продакшене",
+          "lesson": 2,
+          "index": 8,
+          "title": "Деплой и стабильная работа",
+          "desc": "На сервере бот запускается как сервис, перезапускается после сбоев и хранит токены в переменных окружения.",
+          "practice": "Подготовь systemd-сервис или процесс-менеджер для автозапуска бота и проверь перезапуск.",
+          "code": "import sqlite3\n\nconn = sqlite3.connect(\"bot.db\")\nconn.execute(\"\"\"\nCREATE TABLE IF NOT EXISTS requests (\n  id INTEGER PRIMARY KEY,\n  user_id INTEGER,\n  name TEXT,\n  course TEXT\n)\n\"\"\")\nconn.commit()"
+        }
+      ],
+      "short": "Python: Telegram-боты",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса Python: Telegram-боты\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs><pattern id=\"python-bots-grid\" width=\"20\" height=\"20\" patternUnits=\"userSpaceOnUse\"><path d=\"M20 0H0V20\" fill=\"none\" stroke=\"#0b0c0e\" stroke-width=\"1\" opacity=\".12\"/></pattern></defs>\n    <rect width=\"400\" height=\"230\" fill=\"#12b886\"/>\n    <rect width=\"400\" height=\"230\" fill=\"url(#python-bots-grid)\"/>\n    <circle cx=\"342\" cy=\"34\" r=\"92\" fill=\"#4cd9ae\" opacity=\".65\"/>\n    <g transform=\"rotate(-3 136 156)\">\n      <rect x=\"24\" y=\"118\" width=\"218\" height=\"78\" rx=\"24\" fill=\"#fffdf8\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <path d=\"M46 194l-4 18 20-16z\" fill=\"#fffdf8\" stroke=\"#0b0c0e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n      <text x=\"46\" y=\"148\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"14\" fill=\"#0b0c0e\">Привет! Я твой бот</text>\n      <text x=\"46\" y=\"172\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"12\" fill=\"#0b0c0e\" opacity=\".65\">Выбери направление 👇</text>\n      <rect x=\"166\" y=\"186\" width=\"60\" height=\"4\" rx=\"2\" fill=\"#12b886\"/>\n    </g>\n    <g transform=\"rotate(2 296 92)\">\n      <rect x=\"214\" y=\"62\" width=\"162\" height=\"60\" rx=\"22\" fill=\"#14151a\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <text x=\"234\" y=\"86\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"14\" fill=\"#ccff3f\">/start</text>\n      <text x=\"234\" y=\"106\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"11.5\" fill=\"#fffdf8\">Помоги выбрать курс</text>\n    </g>\n    <g transform=\"rotate(-12 326 166)\">\n      <path d=\"M292 146l72-18-34 66-10-28z\" fill=\"#ccff3f\" stroke=\"#0b0c0e\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n      <path d=\"M320 166l24-24\" stroke=\"#0b0c0e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n    </g>\n    <rect x=\"26\" y=\"82\" width=\"76\" height=\"24\" rx=\"12\" fill=\"#14151a\"/>\n    <circle cx=\"42\" cy=\"94\" r=\"4\" fill=\"#ccff3f\"/><text x=\"52\" y=\"98\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"11\" fill=\"#fffdf8\">online</text>\n    </svg>"
+    },
+    {
+      "slug": "smm",
+      "num": "07",
+      "title": "SMM для IT-продуктов",
+      "category": "Продвижение",
+      "price": 449,
+      "level": "Новичок",
+      "hours": 7,
+      "accent": "#ff5ca8",
+      "accent_ink": "#0b0c0e",
+      "popular": 85,
+      "rank": 9,
+      "desc": "Продвижение IT-продуктов и экспертов в соцсетях: стратегия, контент, воронка, короткие видео, реклама и аналитика.",
+      "lead": "Хороший продукт нужно уметь показать. Научишься упаковывать IT-продукт и личный бренд, строить контент-план, писать посты, которые читают, и считать, что реально приводит клиентов.",
+      "tags": [
+        "smm",
+        "маркетинг",
+        "продвижение",
+        "контент",
+        "соцсети",
+        "воронка",
+        "аналитика"
+      ],
+      "outcomes": [
+        "Исследовать аудиторию и формулировать позиционирование",
+        "Строить контент-план и систему рубрик",
+        "Писать сильные тексты и сценарии коротких видео",
+        "Собирать воронку из контента в подписку или заявку",
+        "Читать метрики и улучшать результаты"
+      ],
+      "project": {
+        "title": "Запуск канала IT-продукта",
+        "desc": "Соберёшь стратегию, контент-план на 2 недели, три готовых поста и сценарий короткого видео для своего или учебного IT-проекта."
+      },
+      "modules": [
+        {
+          "title": "Стратегия и аудитория",
+          "code": "Оффер = результат + срок + снятие барьера\n\nПример:\n\"Собери первый сайт за 2 недели\nс поддержкой наставника —\nбез опыта в коде.\"",
+          "lessons": [
+            {
+              "t": "Что такое SMM для IT-продукта",
+              "d": "SMM — это не только посты, а система: кому, что и где мы говорим, чтобы человек дошёл до полезного действия.",
+              "p": "Опиши свой продукт одним предложением: для кого он, какую боль решает и чем отличается."
+            },
+            {
+              "t": "Исследуем аудиторию и конкурентов",
+              "d": "Сегменты, боли и возражения помогают говорить с аудиторией на её языке, а анализ конкурентов — найти свободное место.",
+              "p": "Составь таблицу из трёх сегментов аудитории с их задачами и страхами."
+            },
+            {
+              "t": "Позиционирование и оффер",
+              "d": "Сильное позиционирование отвечает, почему выбрать именно вас, а оффер делает первый шаг понятным и лёгким.",
+              "p": "Сформулируй оффер по формуле: результат + срок + снятие барьера."
+            }
+          ]
+        },
+        {
+          "title": "Контент, который читают",
+          "code": "Структура поста:\n1. Хук — первая строка, которая останавливает скролл\n2. Проблема — то, что узнаёт читатель\n3. Решение — 2–3 конкретных шага\n4. История или пример\n5. CTA — одно понятное действие",
+          "lessons": [
+            {
+              "t": "Контент-план и рубрики",
+              "d": "Рубрики задают разнообразие, а контент-план помогает публиковать регулярно без ежедневного придумывания тем.",
+              "p": "Придумай 4 рубрики для канала IT-школы и распредели 10 тем по дням."
+            },
+            {
+              "t": "Тексты и сторителлинг",
+              "d": "Цепляющий первый абзац, понятная структура и история из жизни удерживают внимание лучше сухих перечислений.",
+              "p": "Напиши пост по структуре: крючок → проблема → история → вывод → призыв к действию."
+            },
+            {
+              "t": "Короткие видео и визуал",
+              "d": "Reels и Shorts работают, когда первые 2 секунды цепляют, а одна мысль раскрывается через простой сценарий.",
+              "p": "Напиши сценарий 30-секундного ролика: хук, проблема, 3 шага решения, финал."
+            }
+          ]
+        },
+        {
+          "title": "Воронка, реклама и аналитика",
+          "code": "Воронка контента:\nОхват → Вовлечение → Подписка → Лид-магнит → Заявка\n\nСчитаем конверсию:\nCTR = переходы / показы × 100%\nCR  = заявки / переходы × 100%",
+          "lessons": [
+            {
+              "t": "Воронка: от просмотра к заявке",
+              "d": "Контент, бесплатный лид-магнит и посадочная страница последовательно ведут человека к покупке.",
+              "p": "Нарисуй воронку из 4 шагов и придумай лид-магнит для IT-курса."
+            },
+            {
+              "t": "Реклама и работа с сообществом",
+              "d": "Платная реклама усиливает работающий контент, а живое сообщество повышает доверие и возвращает людей.",
+              "p": "Подготовь три варианта рекламного объявления с разными болями аудитории."
+            },
+            {
+              "t": "Аналитика и улучшения",
+              "d": "Охват, вовлечённость, переходы и заявки показывают, какие гипотезы масштабировать, а какие — менять.",
+              "p": "Сведи метрики недели в таблицу и выбери один контент для масштабирования."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Стратегия и аудитория",
+          "lesson": 0,
+          "index": 0,
+          "title": "Что такое SMM для IT-продукта",
+          "desc": "SMM — это не только посты, а система: кому, что и где мы говорим, чтобы человек дошёл до полезного действия.",
+          "practice": "Опиши свой продукт одним предложением: для кого он, какую боль решает и чем отличается.",
+          "code": "Оффер = результат + срок + снятие барьера\n\nПример:\n\"Собери первый сайт за 2 недели\nс поддержкой наставника —\nбез опыта в коде.\""
+        },
+        {
+          "module": 0,
+          "module_title": "Стратегия и аудитория",
+          "lesson": 1,
+          "index": 1,
+          "title": "Исследуем аудиторию и конкурентов",
+          "desc": "Сегменты, боли и возражения помогают говорить с аудиторией на её языке, а анализ конкурентов — найти свободное место.",
+          "practice": "Составь таблицу из трёх сегментов аудитории с их задачами и страхами.",
+          "code": "Оффер = результат + срок + снятие барьера\n\nПример:\n\"Собери первый сайт за 2 недели\nс поддержкой наставника —\nбез опыта в коде.\""
+        },
+        {
+          "module": 0,
+          "module_title": "Стратегия и аудитория",
+          "lesson": 2,
+          "index": 2,
+          "title": "Позиционирование и оффер",
+          "desc": "Сильное позиционирование отвечает, почему выбрать именно вас, а оффер делает первый шаг понятным и лёгким.",
+          "practice": "Сформулируй оффер по формуле: результат + срок + снятие барьера.",
+          "code": "Оффер = результат + срок + снятие барьера\n\nПример:\n\"Собери первый сайт за 2 недели\nс поддержкой наставника —\nбез опыта в коде.\""
+        },
+        {
+          "module": 1,
+          "module_title": "Контент, который читают",
+          "lesson": 0,
+          "index": 3,
+          "title": "Контент-план и рубрики",
+          "desc": "Рубрики задают разнообразие, а контент-план помогает публиковать регулярно без ежедневного придумывания тем.",
+          "practice": "Придумай 4 рубрики для канала IT-школы и распредели 10 тем по дням.",
+          "code": "Структура поста:\n1. Хук — первая строка, которая останавливает скролл\n2. Проблема — то, что узнаёт читатель\n3. Решение — 2–3 конкретных шага\n4. История или пример\n5. CTA — одно понятное действие"
+        },
+        {
+          "module": 1,
+          "module_title": "Контент, который читают",
+          "lesson": 1,
+          "index": 4,
+          "title": "Тексты и сторителлинг",
+          "desc": "Цепляющий первый абзац, понятная структура и история из жизни удерживают внимание лучше сухих перечислений.",
+          "practice": "Напиши пост по структуре: крючок → проблема → история → вывод → призыв к действию.",
+          "code": "Структура поста:\n1. Хук — первая строка, которая останавливает скролл\n2. Проблема — то, что узнаёт читатель\n3. Решение — 2–3 конкретных шага\n4. История или пример\n5. CTA — одно понятное действие"
+        },
+        {
+          "module": 1,
+          "module_title": "Контент, который читают",
+          "lesson": 2,
+          "index": 5,
+          "title": "Короткие видео и визуал",
+          "desc": "Reels и Shorts работают, когда первые 2 секунды цепляют, а одна мысль раскрывается через простой сценарий.",
+          "practice": "Напиши сценарий 30-секундного ролика: хук, проблема, 3 шага решения, финал.",
+          "code": "Структура поста:\n1. Хук — первая строка, которая останавливает скролл\n2. Проблема — то, что узнаёт читатель\n3. Решение — 2–3 конкретных шага\n4. История или пример\n5. CTA — одно понятное действие"
+        },
+        {
+          "module": 2,
+          "module_title": "Воронка, реклама и аналитика",
+          "lesson": 0,
+          "index": 6,
+          "title": "Воронка: от просмотра к заявке",
+          "desc": "Контент, бесплатный лид-магнит и посадочная страница последовательно ведут человека к покупке.",
+          "practice": "Нарисуй воронку из 4 шагов и придумай лид-магнит для IT-курса.",
+          "code": "Воронка контента:\nОхват → Вовлечение → Подписка → Лид-магнит → Заявка\n\nСчитаем конверсию:\nCTR = переходы / показы × 100%\nCR  = заявки / переходы × 100%"
+        },
+        {
+          "module": 2,
+          "module_title": "Воронка, реклама и аналитика",
+          "lesson": 1,
+          "index": 7,
+          "title": "Реклама и работа с сообществом",
+          "desc": "Платная реклама усиливает работающий контент, а живое сообщество повышает доверие и возвращает людей.",
+          "practice": "Подготовь три варианта рекламного объявления с разными болями аудитории.",
+          "code": "Воронка контента:\nОхват → Вовлечение → Подписка → Лид-магнит → Заявка\n\nСчитаем конверсию:\nCTR = переходы / показы × 100%\nCR  = заявки / переходы × 100%"
+        },
+        {
+          "module": 2,
+          "module_title": "Воронка, реклама и аналитика",
+          "lesson": 2,
+          "index": 8,
+          "title": "Аналитика и улучшения",
+          "desc": "Охват, вовлечённость, переходы и заявки показывают, какие гипотезы масштабировать, а какие — менять.",
+          "practice": "Сведи метрики недели в таблицу и выбери один контент для масштабирования.",
+          "code": "Воронка контента:\nОхват → Вовлечение → Подписка → Лид-магнит → Заявка\n\nСчитаем конверсию:\nCTR = переходы / показы × 100%\nCR  = заявки / переходы × 100%"
+        }
+      ],
+      "short": "SMM для IT",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса SMM для IT-продуктов\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"400\" height=\"230\" fill=\"#ff5ca8\"/>\n    <circle cx=\"42\" cy=\"204\" r=\"94\" fill=\"#ff8fc1\" opacity=\".7\"/>\n    <circle cx=\"364\" cy=\"30\" r=\"70\" fill=\"#ffd43b\" opacity=\".85\"/>\n    <g stroke=\"#0b0c0e\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M30 48h18M39 39v18\"/><path d=\"M372 196h14M379 189v14\"/></g>\n    <g transform=\"rotate(-3 236 128)\">\n      <rect x=\"120\" y=\"48\" width=\"232\" height=\"164\" rx=\"20\" fill=\"#fffdf8\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <text x=\"140\" y=\"78\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11\" fill=\"#0b0c0e\" opacity=\".6\">ОХВАТ ЗА НЕДЕЛЮ</text>\n      <text x=\"140\" y=\"108\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"800\" font-size=\"26\" fill=\"#0b0c0e\">+248%</text>\n      <g>\n        <rect x=\"142\" y=\"154\" width=\"24\" height=\"40\" rx=\"7\" fill=\"#4f63ff\"/>\n        <rect x=\"178\" y=\"138\" width=\"24\" height=\"56\" rx=\"7\" fill=\"#7c5cff\"/>\n        <rect x=\"214\" y=\"124\" width=\"24\" height=\"70\" rx=\"7\" fill=\"#0b0c0e\"/>\n        <rect x=\"250\" y=\"108\" width=\"24\" height=\"86\" rx=\"7\" fill=\"#ff7b54\"/>\n        <rect x=\"286\" y=\"90\" width=\"24\" height=\"104\" rx=\"7\" fill=\"#ccff3f\" stroke=\"#0b0c0e\" stroke-width=\"2\"/>\n      </g>\n      <path d=\"M144 140C190 132 228 114 300 74\" fill=\"none\" stroke=\"#0b0c0e\" stroke-width=\"2.5\" stroke-dasharray=\"5 5\" stroke-linecap=\"round\"/>\n      <path d=\"M288 72l15.5 1-4.5 15\" fill=\"none\" stroke=\"#0b0c0e\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    </g>\n    <g transform=\"rotate(5 106 132)\">\n      <rect x=\"28\" y=\"106\" width=\"152\" height=\"54\" rx=\"18\" fill=\"#14151a\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <circle cx=\"54\" cy=\"133\" r=\"14\" fill=\"#ff5ca8\"/>\n      <path d=\"M54 139c-6-4-9-7-9-11a5 5 0 019-3 5 5 0 019 3c0 4-3 7-9 11z\" fill=\"#fffdf8\"/>\n      <text x=\"76\" y=\"130\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"14\" fill=\"#ccff3f\">+1 248</text>\n      <text x=\"76\" y=\"147\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"10.5\" fill=\"#fffdf8\">подписчиков</text>\n    </g>\n    <g transform=\"rotate(7 318 184)\">\n      <rect x=\"272\" y=\"170\" width=\"98\" height=\"28\" rx=\"14\" fill=\"#ccff3f\" stroke=\"#0b0c0e\" stroke-width=\"2\"/>\n      <text x=\"288\" y=\"188\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0b0c0e\">Reels · 12k</text>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "sql",
+      "num": "08",
+      "title": "SQL и базы данных",
+      "category": "Инструменты",
+      "price": 499,
+      "level": "Средний",
+      "hours": 8,
+      "accent": "#16b8d4",
+      "accent_ink": "#0b0c0e",
+      "popular": 82,
+      "rank": 10,
+      "desc": "Научишься говорить с базами данных: SELECT, JOIN, GROUP BY, подзапросы, индексы и проектирование схем.",
+      "lead": "Данные — новая нефть, а SQL — язык, на котором с ними говорят. Научишься писать запросы от простых выборок до аналитики с JOIN и агрегатами, спроектируешь базу интернет-магазина.",
+      "tags": [
+        "sql",
+        "базы данных",
+        "данные",
+        "аналитика",
+        "backend",
+        "инструменты"
+      ],
+      "outcomes": [
+        "Писать SELECT с фильтрацией, сортировкой и лимитами",
+        "Связывать таблицы через JOIN",
+        "Считать метрики с GROUP BY и агрегатными функциями",
+        "Использовать подзапросы и CTE",
+        "Проектировать нормализованную схему базы данных"
+      ],
+      "project": {
+        "title": "База интернет-магазина и аналитика продаж",
+        "desc": "Спроектируешь таблицы клиентов, товаров и заказов, наполнишь их тестовыми данными и напишешь запросы для отчёта по выручке."
+      },
+      "modules": [
+        {
+          "title": "Основы SELECT",
+          "code": "SELECT name, price\nFROM products\nWHERE price BETWEEN 1000 AND 5000\n  AND name LIKE '%крем%'\nORDER BY price DESC\nLIMIT 3;",
+          "lessons": [
+            {
+              "t": "Базы данных и таблицы",
+              "d": "Реляционная база хранит данные в таблицах со строками и столбцами, а SQL описывает, что мы хотим получить.",
+              "p": "Установи SQLite или открой онлайн-песочницу и создай таблицу students с тремя полями."
+            },
+            {
+              "t": "SELECT, WHERE и ORDER BY",
+              "d": "SELECT выбирает столбцы, WHERE фильтрует строки, ORDER BY сортирует, а LIMIT ограничивает выдачу.",
+              "p": "Выведи три самых дорогих товара из таблицы products с ценой выше 1000."
+            },
+            {
+              "t": "NULL, LIKE и диапазоны",
+              "d": "IS NULL, LIKE, BETWEEN и IN делают фильтры точнее и помогают обрабатывать пропуски в данных.",
+              "p": "Найди всех клиентов с email на gmail.com и заказами за последний месяц."
+            }
+          ]
+        },
+        {
+          "title": "Связи и агрегаты",
+          "code": "SELECT c.title AS category,\n       COUNT(o.id) AS orders_count,\n       SUM(oi.price * oi.quantity) AS revenue\nFROM categories c\nJOIN products p ON p.category_id = c.id\nJOIN order_items oi ON oi.product_id = p.id\nJOIN orders o ON o.id = oi.order_id\nGROUP BY c.title\nHAVING revenue > 50000\nORDER BY revenue DESC;",
+          "lessons": [
+            {
+              "t": "Первичные и внешние ключи",
+              "d": "PRIMARY KEY уникально определяет строку, а FOREIGN KEY связывает таблицы и защищает от «висячих» ссылок.",
+              "p": "Создай таблицы orders и order_items с внешними ключами на users и products."
+            },
+            {
+              "t": "JOIN: соединяем таблицы",
+              "d": "INNER JOIN возвращает совпадения, LEFT JOIN сохраняет все строки левой таблицы — выбор зависит от вопроса.",
+              "p": "Выведи список заказов с именами клиентов через LEFT JOIN."
+            },
+            {
+              "t": "GROUP BY и агрегатные функции",
+              "d": "COUNT, SUM, AVG, MIN и MAX считают итоги по группам, а HAVING фильтрует уже посчитанные значения.",
+              "p": "Посчитай выручку по категориям товаров и оставь категории с выручкой больше 50 000."
+            }
+          ]
+        },
+        {
+          "title": "Продвинутый SQL и проект",
+          "code": "WITH stats AS (\n  SELECT user_id, AVG(total) AS avg_check\n  FROM orders\n  GROUP BY user_id\n)\nSELECT user_id, avg_check\nFROM stats\nWHERE avg_check > (SELECT AVG(total) FROM orders);",
+          "lessons": [
+            {
+              "t": "Подзапросы и CTE",
+              "d": "Подзапросы и WITH-выражения разбивают сложную логику на понятные шаги и повышают читаемость.",
+              "p": "Найди клиентов, чей средний чек выше среднего по магазину, через CTE."
+            },
+            {
+              "t": "Изменение данных и транзакции",
+              "d": "INSERT, UPDATE и DELETE меняют данные, а транзакция гарантирует, что несколько операций применятся вместе.",
+              "p": "Добавь товар, обнови его цену и удали тестовую запись в одной транзакции."
+            },
+            {
+              "t": "Проектируем базу магазина",
+              "d": "Нормализация убирает дубли, индексы ускоряют поиск, а ER-диаграмма помогает увидеть связи до написания кода.",
+              "p": "Нарисуй схему из 4 таблиц для магазина и напиши топ-5 товаров по выручке."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Основы SELECT",
+          "lesson": 0,
+          "index": 0,
+          "title": "Базы данных и таблицы",
+          "desc": "Реляционная база хранит данные в таблицах со строками и столбцами, а SQL описывает, что мы хотим получить.",
+          "practice": "Установи SQLite или открой онлайн-песочницу и создай таблицу students с тремя полями.",
+          "code": "SELECT name, price\nFROM products\nWHERE price BETWEEN 1000 AND 5000\n  AND name LIKE '%крем%'\nORDER BY price DESC\nLIMIT 3;"
+        },
+        {
+          "module": 0,
+          "module_title": "Основы SELECT",
+          "lesson": 1,
+          "index": 1,
+          "title": "SELECT, WHERE и ORDER BY",
+          "desc": "SELECT выбирает столбцы, WHERE фильтрует строки, ORDER BY сортирует, а LIMIT ограничивает выдачу.",
+          "practice": "Выведи три самых дорогих товара из таблицы products с ценой выше 1000.",
+          "code": "SELECT name, price\nFROM products\nWHERE price BETWEEN 1000 AND 5000\n  AND name LIKE '%крем%'\nORDER BY price DESC\nLIMIT 3;"
+        },
+        {
+          "module": 0,
+          "module_title": "Основы SELECT",
+          "lesson": 2,
+          "index": 2,
+          "title": "NULL, LIKE и диапазоны",
+          "desc": "IS NULL, LIKE, BETWEEN и IN делают фильтры точнее и помогают обрабатывать пропуски в данных.",
+          "practice": "Найди всех клиентов с email на gmail.com и заказами за последний месяц.",
+          "code": "SELECT name, price\nFROM products\nWHERE price BETWEEN 1000 AND 5000\n  AND name LIKE '%крем%'\nORDER BY price DESC\nLIMIT 3;"
+        },
+        {
+          "module": 1,
+          "module_title": "Связи и агрегаты",
+          "lesson": 0,
+          "index": 3,
+          "title": "Первичные и внешние ключи",
+          "desc": "PRIMARY KEY уникально определяет строку, а FOREIGN KEY связывает таблицы и защищает от «висячих» ссылок.",
+          "practice": "Создай таблицы orders и order_items с внешними ключами на users и products.",
+          "code": "SELECT c.title AS category,\n       COUNT(o.id) AS orders_count,\n       SUM(oi.price * oi.quantity) AS revenue\nFROM categories c\nJOIN products p ON p.category_id = c.id\nJOIN order_items oi ON oi.product_id = p.id\nJOIN orders o ON o.id = oi.order_id\nGROUP BY c.title\nHAVING revenue > 50000\nORDER BY revenue DESC;"
+        },
+        {
+          "module": 1,
+          "module_title": "Связи и агрегаты",
+          "lesson": 1,
+          "index": 4,
+          "title": "JOIN: соединяем таблицы",
+          "desc": "INNER JOIN возвращает совпадения, LEFT JOIN сохраняет все строки левой таблицы — выбор зависит от вопроса.",
+          "practice": "Выведи список заказов с именами клиентов через LEFT JOIN.",
+          "code": "SELECT c.title AS category,\n       COUNT(o.id) AS orders_count,\n       SUM(oi.price * oi.quantity) AS revenue\nFROM categories c\nJOIN products p ON p.category_id = c.id\nJOIN order_items oi ON oi.product_id = p.id\nJOIN orders o ON o.id = oi.order_id\nGROUP BY c.title\nHAVING revenue > 50000\nORDER BY revenue DESC;"
+        },
+        {
+          "module": 1,
+          "module_title": "Связи и агрегаты",
+          "lesson": 2,
+          "index": 5,
+          "title": "GROUP BY и агрегатные функции",
+          "desc": "COUNT, SUM, AVG, MIN и MAX считают итоги по группам, а HAVING фильтрует уже посчитанные значения.",
+          "practice": "Посчитай выручку по категориям товаров и оставь категории с выручкой больше 50 000.",
+          "code": "SELECT c.title AS category,\n       COUNT(o.id) AS orders_count,\n       SUM(oi.price * oi.quantity) AS revenue\nFROM categories c\nJOIN products p ON p.category_id = c.id\nJOIN order_items oi ON oi.product_id = p.id\nJOIN orders o ON o.id = oi.order_id\nGROUP BY c.title\nHAVING revenue > 50000\nORDER BY revenue DESC;"
+        },
+        {
+          "module": 2,
+          "module_title": "Продвинутый SQL и проект",
+          "lesson": 0,
+          "index": 6,
+          "title": "Подзапросы и CTE",
+          "desc": "Подзапросы и WITH-выражения разбивают сложную логику на понятные шаги и повышают читаемость.",
+          "practice": "Найди клиентов, чей средний чек выше среднего по магазину, через CTE.",
+          "code": "WITH stats AS (\n  SELECT user_id, AVG(total) AS avg_check\n  FROM orders\n  GROUP BY user_id\n)\nSELECT user_id, avg_check\nFROM stats\nWHERE avg_check > (SELECT AVG(total) FROM orders);"
+        },
+        {
+          "module": 2,
+          "module_title": "Продвинутый SQL и проект",
+          "lesson": 1,
+          "index": 7,
+          "title": "Изменение данных и транзакции",
+          "desc": "INSERT, UPDATE и DELETE меняют данные, а транзакция гарантирует, что несколько операций применятся вместе.",
+          "practice": "Добавь товар, обнови его цену и удали тестовую запись в одной транзакции.",
+          "code": "WITH stats AS (\n  SELECT user_id, AVG(total) AS avg_check\n  FROM orders\n  GROUP BY user_id\n)\nSELECT user_id, avg_check\nFROM stats\nWHERE avg_check > (SELECT AVG(total) FROM orders);"
+        },
+        {
+          "module": 2,
+          "module_title": "Продвинутый SQL и проект",
+          "lesson": 2,
+          "index": 8,
+          "title": "Проектируем базу магазина",
+          "desc": "Нормализация убирает дубли, индексы ускоряют поиск, а ER-диаграмма помогает увидеть связи до написания кода.",
+          "practice": "Нарисуй схему из 4 таблиц для магазина и напиши топ-5 товаров по выручке.",
+          "code": "WITH stats AS (\n  SELECT user_id, AVG(total) AS avg_check\n  FROM orders\n  GROUP BY user_id\n)\nSELECT user_id, avg_check\nFROM stats\nWHERE avg_check > (SELECT AVG(total) FROM orders);"
+        }
+      ],
+      "short": "SQL и базы данных",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса SQL и базы данных\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"400\" height=\"230\" fill=\"#16b8d4\"/>\n    <circle cx=\"48\" cy=\"202\" r=\"84\" fill=\"#ccff3f\" opacity=\".9\"/>\n    <circle cx=\"358\" cy=\"40\" r=\"76\" fill=\"#7fe0f0\" opacity=\".55\"/>\n    <text x=\"14\" y=\"214\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"800\" font-size=\"39\" fill=\"#fffdf8\">SELECT *</text>\n    <g transform=\"rotate(2 230 130)\">\n      <rect x=\"102\" y=\"44\" width=\"258\" height=\"172\" rx=\"16\" fill=\"#10161b\" stroke=\"#0b0c0e\" stroke-width=\"2.5\"/>\n      <rect x=\"102\" y=\"44\" width=\"258\" height=\"34\" rx=\"16\" fill=\"#0b1116\"/>\n      <text x=\"122\" y=\"66\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11.5\" fill=\"#61dafb\">id</text>\n      <text x=\"172\" y=\"66\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11.5\" fill=\"#61dafb\">course</text>\n      <text x=\"292\" y=\"66\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11.5\" fill=\"#61dafb\">price</text>\n      <g font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"12\" fill=\"#fffdf8\">\n        <text x=\"122\" y=\"104\">01</text><text x=\"172\" y=\"104\">HTML</text><text x=\"292\" y=\"104\">149</text>\n        <text x=\"122\" y=\"134\">02</text><text x=\"172\" y=\"134\">Python</text><text x=\"292\" y=\"134\">349</text>\n        <text x=\"122\" y=\"164\">10</text><text x=\"172\" y=\"164\">AI</text><text x=\"292\" y=\"164\">749</text>\n        <text x=\"122\" y=\"194\">∞</text><text x=\"172\" y=\"194\">в подписке</text>\n      </g>\n      <line x1=\"114\" y1=\"114\" x2=\"348\" y2=\"114\" stroke=\"#fffdf8\" opacity=\".12\"/>\n      <line x1=\"114\" y1=\"144\" x2=\"348\" y2=\"144\" stroke=\"#fffdf8\" opacity=\".12\"/>\n      <line x1=\"114\" y1=\"174\" x2=\"348\" y2=\"174\" stroke=\"#fffdf8\" opacity=\".12\"/>\n      <rect x=\"276\" y=\"178\" width=\"76\" height=\"24\" rx=\"7\" fill=\"#ccff3f\"/>\n      <text x=\"288\" y=\"194\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"12\" fill=\"#0b0c0e\">0 ₽</text>\n    </g>\n    </svg>"
+    },
+    {
+      "slug": "react",
+      "num": "09",
+      "title": "React: современные интерфейсы",
+      "category": "Frontend",
+      "price": 599,
+      "level": "Средний",
+      "hours": 11,
+      "accent": "#61dafb",
+      "accent_ink": "#0b0c0e",
+      "popular": 94,
+      "rank": 5,
+      "desc": "Компоненты, props, состояние, хуки, роутинг и запросы к API — соберёшь современное SPA на React.",
+      "lead": "React помогает строить интерфейсы из переиспользуемых компонентов и управлять сложным состоянием без спагетти-кода. Освоишь компоненты, хуки, работу с API и соберёшь полноценную доску задач.",
+      "tags": [
+        "react",
+        "javascript",
+        "frontend",
+        "хуки",
+        "spa",
+        "api"
+      ],
+      "outcomes": [
+        "Разбивать интерфейс на компоненты и передавать props",
+        "Управлять состоянием через useState и useReducer",
+        "Работать с побочными эффектами в useEffect",
+        "Подключать роутинг и запрашивать данные из API",
+        "Собрать SPA-доску задач с фильтрами и localStorage"
+      ],
+      "project": {
+        "title": "SPA-доска задач «Поток»",
+        "desc": "Приложение с колонками «Надо», «В работе», «Готово»: создание задач, смена статуса, фильтры, сохранение в localStorage и адаптивный интерфейс."
+      },
+      "modules": [
+        {
+          "title": "Компоненты и JSX",
+          "code": "function CourseCard({ title, price, level }) {\n  return (\n    <article className=\"card\">\n      <h3>{title}</h3>\n      <p>{level} · {price} ₽</p>\n    </article>\n  );\n}\n\nexport default function App() {\n  const items = [{ id: 1, title: \"React\", price: 599, level: \"Средний\" }];\n  return items.map((item) => <CourseCard key={item.id} {...item} />);\n}",
+          "lessons": [
+            {
+              "t": "Первый компонент и JSX",
+              "d": "Компонент — функция, возвращающая разметку; JSX позволяет описывать интерфейс прямо в JavaScript.",
+              "p": "Создай компонент Header с заголовком и кнопкой и отрендери его в App."
+            },
+            {
+              "t": "Props и композиция",
+              "d": "Props передают данные сверху вниз, а композиция позволяет собирать сложные интерфейсы из маленьких компонентов.",
+              "p": "Сделай компонент CourseCard с props title, price и level и выведи три карточки."
+            },
+            {
+              "t": "Списки, ключи и условный рендер",
+              "d": "map превращает массив данных в список компонентов, а key помогает React эффективно обновлять DOM.",
+              "p": "Отрендери список задач и покажи заглушку «Задач пока нет», если массив пуст."
+            }
+          ]
+        },
+        {
+          "title": "Состояние и хуки",
+          "code": "import { useEffect, useState } from \"react\";\n\nexport default function Users() {\n  const [users, setUsers] = useState([]);\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    fetch(\"https://jsonplaceholder.typicode.com/users\")\n      .then((res) => res.json())\n      .then(setUsers)\n      .finally(() => setLoading(false));\n  }, []);\n\n  if (loading) return <p>Загрузка…</p>;\n  return <ul>{users.map((u) => <li key={u.id}>{u.name}</li>)}</ul>;\n}",
+          "lessons": [
+            {
+              "t": "useState: интерфейс реагирует на действия",
+              "d": "useState хранит данные компонента; когда состояние меняется, React перерисовывает интерфейс.",
+              "p": "Сделай счётчик и переключатель темы на useState."
+            },
+            {
+              "t": "useEffect и работа с API",
+              "d": "useEffect запускает побочные эффекты после рендера: загрузку данных, подписки и таймеры — с функцией очистки.",
+              "p": "Загрузи список пользователей с JSONPlaceholder и покажи состояния загрузки и ошибки."
+            },
+            {
+              "t": "Формы и контролируемые поля",
+              "d": "Контролируемый input хранит значение в состоянии, поэтому формы легко валидировать и сбрасывать.",
+              "p": "Сделай форму добавления задачи с валидацией пустого поля."
+            }
+          ]
+        },
+        {
+          "title": "Архитектура и проект",
+          "code": "function tasksReducer(state, action) {\n  switch (action.type) {\n    case \"add\":\n      return [...state, { id: crypto.randomUUID(), title: action.title, status: \"todo\" }];\n    case \"move\":\n      return state.map((t) => t.id === action.id ? { ...t, status: action.status } : t);\n    default:\n      return state;\n  }\n}",
+          "lessons": [
+            {
+              "t": "Подъём состояния и useReducer",
+              "d": "Общее состояние поднимают в ближайший общий родитель, а useReducer упрощает сложные переходы между состояниями.",
+              "p": "Перенеси задачи в App и опиши добавление и смену статуса через useReducer."
+            },
+            {
+              "t": "Роутинг и структура проекта",
+              "d": "React Router делит приложение на страницы без перезагрузки, а понятная структура папок упрощает рост проекта.",
+              "p": "Добавь маршруты «/» со списком задач и «/about» со страницей о проекте."
+            },
+            {
+              "t": "Собираем доску задач «Поток»",
+              "d": "Соединяем компоненты, состояние, localStorage и фильтры в готовое SPA и проверяем сборку.",
+              "p": "Заверши доску задач: три колонки, перенос статуса, фильтр по приоритету и сохранение после перезагрузки."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Компоненты и JSX",
+          "lesson": 0,
+          "index": 0,
+          "title": "Первый компонент и JSX",
+          "desc": "Компонент — функция, возвращающая разметку; JSX позволяет описывать интерфейс прямо в JavaScript.",
+          "practice": "Создай компонент Header с заголовком и кнопкой и отрендери его в App.",
+          "code": "function CourseCard({ title, price, level }) {\n  return (\n    <article className=\"card\">\n      <h3>{title}</h3>\n      <p>{level} · {price} ₽</p>\n    </article>\n  );\n}\n\nexport default function App() {\n  const items = [{ id: 1, title: \"React\", price: 599, level: \"Средний\" }];\n  return items.map((item) => <CourseCard key={item.id} {...item} />);\n}"
+        },
+        {
+          "module": 0,
+          "module_title": "Компоненты и JSX",
+          "lesson": 1,
+          "index": 1,
+          "title": "Props и композиция",
+          "desc": "Props передают данные сверху вниз, а композиция позволяет собирать сложные интерфейсы из маленьких компонентов.",
+          "practice": "Сделай компонент CourseCard с props title, price и level и выведи три карточки.",
+          "code": "function CourseCard({ title, price, level }) {\n  return (\n    <article className=\"card\">\n      <h3>{title}</h3>\n      <p>{level} · {price} ₽</p>\n    </article>\n  );\n}\n\nexport default function App() {\n  const items = [{ id: 1, title: \"React\", price: 599, level: \"Средний\" }];\n  return items.map((item) => <CourseCard key={item.id} {...item} />);\n}"
+        },
+        {
+          "module": 0,
+          "module_title": "Компоненты и JSX",
+          "lesson": 2,
+          "index": 2,
+          "title": "Списки, ключи и условный рендер",
+          "desc": "map превращает массив данных в список компонентов, а key помогает React эффективно обновлять DOM.",
+          "practice": "Отрендери список задач и покажи заглушку «Задач пока нет», если массив пуст.",
+          "code": "function CourseCard({ title, price, level }) {\n  return (\n    <article className=\"card\">\n      <h3>{title}</h3>\n      <p>{level} · {price} ₽</p>\n    </article>\n  );\n}\n\nexport default function App() {\n  const items = [{ id: 1, title: \"React\", price: 599, level: \"Средний\" }];\n  return items.map((item) => <CourseCard key={item.id} {...item} />);\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Состояние и хуки",
+          "lesson": 0,
+          "index": 3,
+          "title": "useState: интерфейс реагирует на действия",
+          "desc": "useState хранит данные компонента; когда состояние меняется, React перерисовывает интерфейс.",
+          "practice": "Сделай счётчик и переключатель темы на useState.",
+          "code": "import { useEffect, useState } from \"react\";\n\nexport default function Users() {\n  const [users, setUsers] = useState([]);\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    fetch(\"https://jsonplaceholder.typicode.com/users\")\n      .then((res) => res.json())\n      .then(setUsers)\n      .finally(() => setLoading(false));\n  }, []);\n\n  if (loading) return <p>Загрузка…</p>;\n  return <ul>{users.map((u) => <li key={u.id}>{u.name}</li>)}</ul>;\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Состояние и хуки",
+          "lesson": 1,
+          "index": 4,
+          "title": "useEffect и работа с API",
+          "desc": "useEffect запускает побочные эффекты после рендера: загрузку данных, подписки и таймеры — с функцией очистки.",
+          "practice": "Загрузи список пользователей с JSONPlaceholder и покажи состояния загрузки и ошибки.",
+          "code": "import { useEffect, useState } from \"react\";\n\nexport default function Users() {\n  const [users, setUsers] = useState([]);\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    fetch(\"https://jsonplaceholder.typicode.com/users\")\n      .then((res) => res.json())\n      .then(setUsers)\n      .finally(() => setLoading(false));\n  }, []);\n\n  if (loading) return <p>Загрузка…</p>;\n  return <ul>{users.map((u) => <li key={u.id}>{u.name}</li>)}</ul>;\n}"
+        },
+        {
+          "module": 1,
+          "module_title": "Состояние и хуки",
+          "lesson": 2,
+          "index": 5,
+          "title": "Формы и контролируемые поля",
+          "desc": "Контролируемый input хранит значение в состоянии, поэтому формы легко валидировать и сбрасывать.",
+          "practice": "Сделай форму добавления задачи с валидацией пустого поля.",
+          "code": "import { useEffect, useState } from \"react\";\n\nexport default function Users() {\n  const [users, setUsers] = useState([]);\n  const [loading, setLoading] = useState(true);\n\n  useEffect(() => {\n    fetch(\"https://jsonplaceholder.typicode.com/users\")\n      .then((res) => res.json())\n      .then(setUsers)\n      .finally(() => setLoading(false));\n  }, []);\n\n  if (loading) return <p>Загрузка…</p>;\n  return <ul>{users.map((u) => <li key={u.id}>{u.name}</li>)}</ul>;\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Архитектура и проект",
+          "lesson": 0,
+          "index": 6,
+          "title": "Подъём состояния и useReducer",
+          "desc": "Общее состояние поднимают в ближайший общий родитель, а useReducer упрощает сложные переходы между состояниями.",
+          "practice": "Перенеси задачи в App и опиши добавление и смену статуса через useReducer.",
+          "code": "function tasksReducer(state, action) {\n  switch (action.type) {\n    case \"add\":\n      return [...state, { id: crypto.randomUUID(), title: action.title, status: \"todo\" }];\n    case \"move\":\n      return state.map((t) => t.id === action.id ? { ...t, status: action.status } : t);\n    default:\n      return state;\n  }\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Архитектура и проект",
+          "lesson": 1,
+          "index": 7,
+          "title": "Роутинг и структура проекта",
+          "desc": "React Router делит приложение на страницы без перезагрузки, а понятная структура папок упрощает рост проекта.",
+          "practice": "Добавь маршруты «/» со списком задач и «/about» со страницей о проекте.",
+          "code": "function tasksReducer(state, action) {\n  switch (action.type) {\n    case \"add\":\n      return [...state, { id: crypto.randomUUID(), title: action.title, status: \"todo\" }];\n    case \"move\":\n      return state.map((t) => t.id === action.id ? { ...t, status: action.status } : t);\n    default:\n      return state;\n  }\n}"
+        },
+        {
+          "module": 2,
+          "module_title": "Архитектура и проект",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем доску задач «Поток»",
+          "desc": "Соединяем компоненты, состояние, localStorage и фильтры в готовое SPA и проверяем сборку.",
+          "practice": "Заверши доску задач: три колонки, перенос статуса, фильтр по приоритету и сохранение после перезагрузки.",
+          "code": "function tasksReducer(state, action) {\n  switch (action.type) {\n    case \"add\":\n      return [...state, { id: crypto.randomUUID(), title: action.title, status: \"todo\" }];\n    case \"move\":\n      return state.map((t) => t.id === action.id ? { ...t, status: action.status } : t);\n    default:\n      return state;\n  }\n}"
+        }
+      ],
+      "short": "React: интерфейсы",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса React: современные интерфейсы\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs><pattern id=\"react-grid\" width=\"22\" height=\"22\" patternUnits=\"userSpaceOnUse\"><path d=\"M22 0H0V22\" fill=\"none\" stroke=\"#61dafb\" stroke-width=\"1\" opacity=\".12\"/></pattern></defs>\n    <rect width=\"400\" height=\"230\" fill=\"#0f1722\"/>\n    <rect width=\"400\" height=\"230\" fill=\"url(#react-grid)\"/>\n    <circle cx=\"306\" cy=\"118\" r=\"112\" fill=\"#61dafb\" opacity=\".1\"/>\n    <g transform=\"translate(306 118)\" fill=\"none\" stroke=\"#61dafb\" stroke-width=\"4\">\n      <ellipse rx=\"76\" ry=\"29\"/>\n      <ellipse rx=\"76\" ry=\"29\" transform=\"rotate(60)\"/>\n      <ellipse rx=\"76\" ry=\"29\" transform=\"rotate(120)\"/>\n      <circle r=\"13\" fill=\"#61dafb\" stroke=\"none\"/>\n    </g>\n    <g transform=\"rotate(-2 138 126)\">\n      <rect x=\"26\" y=\"56\" width=\"212\" height=\"150\" rx=\"16\" fill=\"#17202e\" stroke=\"#61dafb\" stroke-width=\"1.5\" stroke-opacity=\".55\"/>\n      <circle cx=\"46\" cy=\"76\" r=\"4.5\" fill=\"#ff6b4a\"/><circle cx=\"61\" cy=\"76\" r=\"4.5\" fill=\"#ffd43b\"/><circle cx=\"76\" cy=\"76\" r=\"4.5\" fill=\"#12b886\"/>\n      <g font-family=\"'JetBrains Mono', Consolas, monospace\" font-size=\"12.5\">\n        <text x=\"44\" y=\"108\" fill=\"#ff7ab8\">function <tspan fill=\"#61dafb\">App</tspan><tspan fill=\"#fffdf8\">() {</tspan></text>\n        <text x=\"58\" y=\"130\" fill=\"#fffdf8\">const [x, setX] =</text>\n        <text x=\"58\" y=\"152\" fill=\"#ccff3f\">  useState(0);</text>\n        <text x=\"58\" y=\"174\" fill=\"#fffdf8\">return &lt;Future /&gt;;</text>\n        <text x=\"44\" y=\"194\" fill=\"#fffdf8\">}</text>\n      </g>\n    </g>\n    <rect x=\"268\" y=\"182\" width=\"108\" height=\"26\" rx=\"13\" fill=\"#ccff3f\"/>\n    <text x=\"282\" y=\"199\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"11\" fill=\"#0b0c0e\">npm run build</text>\n    </svg>"
+    },
+    {
+      "slug": "ai",
+      "num": "10",
+      "title": "Нейросети для разработчика",
+      "category": "AI",
+      "price": 749,
+      "level": "Средний",
+      "hours": 10,
+      "accent": "#ccff3f",
+      "accent_ink": "#0b0c0e",
+      "popular": 99,
+      "rank": 2,
+      "desc": "Практический AI-стек для разработчика: промпты, LLM API, RAG, агенты, автоматизация и этика использования.",
+      "lead": "Нейросети меняют то, как пишут код, ищут баги и запускают продукты. Разберёшься, как работают LLM, научишься составлять промпты, подключать API, собирать RAG-поиск и автоматизировать рутину.",
+      "tags": [
+        "ai",
+        "нейросети",
+        "llm",
+        "промпты",
+        "rag",
+        "агенты",
+        "python"
+      ],
+      "outcomes": [
+        "Понимать, как устроены LLM и их ограничения",
+        "Писать точные промпты для кода, текста и анализа",
+        "Подключать LLM API в Python-скрипты",
+        "Собирать RAG-поиск по своим документам",
+        "Автоматизировать рутину и проверять результат"
+      ],
+      "project": {
+        "title": "AI-ассистент для код-ревью",
+        "desc": "Скрипт принимает diff или файл, проверяет код по чек-листу, предлагает улучшения и оформляет структурированный отчёт."
+      },
+      "modules": [
+        {
+          "title": "Как работают нейросети",
+          "code": "РОЛЬ: Ты senior Python-разработчик и наставник.\nЗАДАЧА: Отревьюй код ниже.\nКОНТЕКСТ: Проект для новичков, Python 3.12.\nОГРАНИЧЕНИЯ: Не переписывай всё, укажи 3 главных улучшения.\nФОРМАТ: 1) Риск 2) Почему 3) Как исправить\nКОД: <вставьте код>",
+          "lessons": [
+            {
+              "t": "LLM без магии: токены и вероятности",
+              "d": "Языковая модель предсказывает следующий токен на основе контекста; понимание этого объясняет и силу, и галлюцинации.",
+              "p": "Разбей фразу «Я пишу код на Python» на токены в токенизаторе и посмотри вероятности продолжений."
+            },
+            {
+              "t": "Промпт-инжиниринг: роль, контекст, формат",
+              "d": "Хороший промпт задаёт роль, задачу, контекст, ограничения и формат ответа — модель меньше угадывает.",
+              "p": "Перепиши расплывчатый запрос «сделай сайт» в структурированный промпт с критериями."
+            },
+            {
+              "t": "Галлюцинации, контекст и проверка фактов",
+              "d": "Модель может уверенно ошибаться, поэтому критичные факты, код и цифры нужно проверять и давать ей источники.",
+              "p": "Проверь три ответа модели о вашем стеке и отметь, где нужны источники."
+            }
+          ]
+        },
+        {
+          "title": "API и автоматизация",
+          "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"LLM_API_KEY\"])\n\nresponse = client.chat.completions.create(\n    model=\"model-name\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"Ты помогаешь писать понятный код.\"},\n        {\"role\": \"user\", \"content\": \"Объясни, что делает list comprehension.\"},\n    ],\n    temperature=0.3,\n)\nprint(response.choices[0].message.content)",
+          "lessons": [
+            {
+              "t": "LLM API: первый запрос из Python",
+              "d": "API принимает сообщения и возвращает ответ модели; ключ хранят в переменных окружения, а параметры temperature управляют вариативностью.",
+              "p": "Отправь запрос через API с системным промптом и распечатай ответ; обработай ошибки сети."
+            },
+            {
+              "t": "Структурированный вывод и функции",
+              "d": "Прося модель вернуть JSON по схеме и используя function calling, можно надёжно встраивать AI в программы.",
+              "p": "Попроси модель вернуть JSON с полями title, tasks и priority и провалидируй его."
+            },
+            {
+              "t": "Автоматизация рутины",
+              "d": "Суммаризация писем, генерация тестов, черновики документации и разбор логов экономят часы, если процесс воспроизводим.",
+              "p": "Напиши скрипт, который читает текстовый файл и делает краткое резюме из пяти пунктов."
+            }
+          ]
+        },
+        {
+          "title": "RAG, агенты и проект",
+          "code": "# RAG в три шага:\n# 1. chunks = split_documents(docs)\n# 2. hits = vector_store.search(question, top_k=3)\n# 3. prompt = build_prompt(question, context=hits)\n\nprompt = f\"\"\"\nОтветь на вопрос, опираясь ТОЛЬКО на контекст.\nЕсли ответа нет — так и скажи.\n\nКонтекст:\n{context}\n\nВопрос: {question}\n\"\"\"",
+          "lessons": [
+            {
+              "t": "RAG: отвечаем по своим документам",
+              "d": "RAG сначала ищет релевантные фрагменты в базе знаний, а затем просит модель ответить только по ним — это снижает галлюцинации.",
+              "p": "Разбей README проекта на чанки, найди топ-3 по эмбеддингам и передай их в промпт."
+            },
+            {
+              "t": "Агенты и инструменты",
+              "d": "Агент сам выбирает инструменты — поиск, калькулятор, запуск кода — но нуждается в ограничениях и подтверждении опасных действий.",
+              "p": "Опиши агента для код-ревью: какие у него инструменты и когда он останавливается."
+            },
+            {
+              "t": "Собираем AI-ассистента код-ревью",
+              "d": "Объединяем промпт-чек-лист, вызов API и обработку diff в аккуратный CLI-скрипт с понятным отчётом.",
+              "p": "Собери скрипт: прими файл или diff, получи замечания в JSON и выведи отчёт с приоритетами."
+            }
+          ]
+        }
+      ],
+      "lessons_count": 9,
+      "modules_count": 3,
+      "lesson_list": [
+        {
+          "module": 0,
+          "module_title": "Как работают нейросети",
+          "lesson": 0,
+          "index": 0,
+          "title": "LLM без магии: токены и вероятности",
+          "desc": "Языковая модель предсказывает следующий токен на основе контекста; понимание этого объясняет и силу, и галлюцинации.",
+          "practice": "Разбей фразу «Я пишу код на Python» на токены в токенизаторе и посмотри вероятности продолжений.",
+          "code": "РОЛЬ: Ты senior Python-разработчик и наставник.\nЗАДАЧА: Отревьюй код ниже.\nКОНТЕКСТ: Проект для новичков, Python 3.12.\nОГРАНИЧЕНИЯ: Не переписывай всё, укажи 3 главных улучшения.\nФОРМАТ: 1) Риск 2) Почему 3) Как исправить\nКОД: <вставьте код>"
+        },
+        {
+          "module": 0,
+          "module_title": "Как работают нейросети",
+          "lesson": 1,
+          "index": 1,
+          "title": "Промпт-инжиниринг: роль, контекст, формат",
+          "desc": "Хороший промпт задаёт роль, задачу, контекст, ограничения и формат ответа — модель меньше угадывает.",
+          "practice": "Перепиши расплывчатый запрос «сделай сайт» в структурированный промпт с критериями.",
+          "code": "РОЛЬ: Ты senior Python-разработчик и наставник.\nЗАДАЧА: Отревьюй код ниже.\nКОНТЕКСТ: Проект для новичков, Python 3.12.\nОГРАНИЧЕНИЯ: Не переписывай всё, укажи 3 главных улучшения.\nФОРМАТ: 1) Риск 2) Почему 3) Как исправить\nКОД: <вставьте код>"
+        },
+        {
+          "module": 0,
+          "module_title": "Как работают нейросети",
+          "lesson": 2,
+          "index": 2,
+          "title": "Галлюцинации, контекст и проверка фактов",
+          "desc": "Модель может уверенно ошибаться, поэтому критичные факты, код и цифры нужно проверять и давать ей источники.",
+          "practice": "Проверь три ответа модели о вашем стеке и отметь, где нужны источники.",
+          "code": "РОЛЬ: Ты senior Python-разработчик и наставник.\nЗАДАЧА: Отревьюй код ниже.\nКОНТЕКСТ: Проект для новичков, Python 3.12.\nОГРАНИЧЕНИЯ: Не переписывай всё, укажи 3 главных улучшения.\nФОРМАТ: 1) Риск 2) Почему 3) Как исправить\nКОД: <вставьте код>"
+        },
+        {
+          "module": 1,
+          "module_title": "API и автоматизация",
+          "lesson": 0,
+          "index": 3,
+          "title": "LLM API: первый запрос из Python",
+          "desc": "API принимает сообщения и возвращает ответ модели; ключ хранят в переменных окружения, а параметры temperature управляют вариативностью.",
+          "practice": "Отправь запрос через API с системным промптом и распечатай ответ; обработай ошибки сети.",
+          "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"LLM_API_KEY\"])\n\nresponse = client.chat.completions.create(\n    model=\"model-name\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"Ты помогаешь писать понятный код.\"},\n        {\"role\": \"user\", \"content\": \"Объясни, что делает list comprehension.\"},\n    ],\n    temperature=0.3,\n)\nprint(response.choices[0].message.content)"
+        },
+        {
+          "module": 1,
+          "module_title": "API и автоматизация",
+          "lesson": 1,
+          "index": 4,
+          "title": "Структурированный вывод и функции",
+          "desc": "Прося модель вернуть JSON по схеме и используя function calling, можно надёжно встраивать AI в программы.",
+          "practice": "Попроси модель вернуть JSON с полями title, tasks и priority и провалидируй его.",
+          "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"LLM_API_KEY\"])\n\nresponse = client.chat.completions.create(\n    model=\"model-name\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"Ты помогаешь писать понятный код.\"},\n        {\"role\": \"user\", \"content\": \"Объясни, что делает list comprehension.\"},\n    ],\n    temperature=0.3,\n)\nprint(response.choices[0].message.content)"
+        },
+        {
+          "module": 1,
+          "module_title": "API и автоматизация",
+          "lesson": 2,
+          "index": 5,
+          "title": "Автоматизация рутины",
+          "desc": "Суммаризация писем, генерация тестов, черновики документации и разбор логов экономят часы, если процесс воспроизводим.",
+          "practice": "Напиши скрипт, который читает текстовый файл и делает краткое резюме из пяти пунктов.",
+          "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"LLM_API_KEY\"])\n\nresponse = client.chat.completions.create(\n    model=\"model-name\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"Ты помогаешь писать понятный код.\"},\n        {\"role\": \"user\", \"content\": \"Объясни, что делает list comprehension.\"},\n    ],\n    temperature=0.3,\n)\nprint(response.choices[0].message.content)"
+        },
+        {
+          "module": 2,
+          "module_title": "RAG, агенты и проект",
+          "lesson": 0,
+          "index": 6,
+          "title": "RAG: отвечаем по своим документам",
+          "desc": "RAG сначала ищет релевантные фрагменты в базе знаний, а затем просит модель ответить только по ним — это снижает галлюцинации.",
+          "practice": "Разбей README проекта на чанки, найди топ-3 по эмбеддингам и передай их в промпт.",
+          "code": "# RAG в три шага:\n# 1. chunks = split_documents(docs)\n# 2. hits = vector_store.search(question, top_k=3)\n# 3. prompt = build_prompt(question, context=hits)\n\nprompt = f\"\"\"\nОтветь на вопрос, опираясь ТОЛЬКО на контекст.\nЕсли ответа нет — так и скажи.\n\nКонтекст:\n{context}\n\nВопрос: {question}\n\"\"\""
+        },
+        {
+          "module": 2,
+          "module_title": "RAG, агенты и проект",
+          "lesson": 1,
+          "index": 7,
+          "title": "Агенты и инструменты",
+          "desc": "Агент сам выбирает инструменты — поиск, калькулятор, запуск кода — но нуждается в ограничениях и подтверждении опасных действий.",
+          "practice": "Опиши агента для код-ревью: какие у него инструменты и когда он останавливается.",
+          "code": "# RAG в три шага:\n# 1. chunks = split_documents(docs)\n# 2. hits = vector_store.search(question, top_k=3)\n# 3. prompt = build_prompt(question, context=hits)\n\nprompt = f\"\"\"\nОтветь на вопрос, опираясь ТОЛЬКО на контекст.\nЕсли ответа нет — так и скажи.\n\nКонтекст:\n{context}\n\nВопрос: {question}\n\"\"\""
+        },
+        {
+          "module": 2,
+          "module_title": "RAG, агенты и проект",
+          "lesson": 2,
+          "index": 8,
+          "title": "Собираем AI-ассистента код-ревью",
+          "desc": "Объединяем промпт-чек-лист, вызов API и обработку diff в аккуратный CLI-скрипт с понятным отчётом.",
+          "practice": "Собери скрипт: прими файл или diff, получи замечания в JSON и выведи отчёт с приоритетами.",
+          "code": "# RAG в три шага:\n# 1. chunks = split_documents(docs)\n# 2. hits = vector_store.search(question, top_k=3)\n# 3. prompt = build_prompt(question, context=hits)\n\nprompt = f\"\"\"\nОтветь на вопрос, опираясь ТОЛЬКО на контекст.\nЕсли ответа нет — так и скажи.\n\nКонтекст:\n{context}\n\nВопрос: {question}\n\"\"\""
+        }
+      ],
+      "short": "Нейросети для разработчика",
+      "cover_svg": "<svg class=\"cover-svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Обложка курса Нейросети для разработчика\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs>\n      <radialGradient id=\"ai-orb\" cx=\"35%\" cy=\"30%\" r=\"80%\">\n        <stop offset=\"0\" stop-color=\"#fff7b0\"/><stop offset=\".35\" stop-color=\"#ff7ab8\"/>\n        <stop offset=\".7\" stop-color=\"#7c5cff\"/><stop offset=\"1\" stop-color=\"#2f2ab8\"/>\n      </radialGradient>\n      <pattern id=\"ai-dots\" width=\"16\" height=\"16\" patternUnits=\"userSpaceOnUse\"><circle cx=\"2\" cy=\"2\" r=\"1.6\" fill=\"#0b0c0e\" opacity=\".2\"/></pattern>\n    </defs>\n    <rect width=\"400\" height=\"230\" fill=\"#ccff3f\"/>\n    <rect width=\"150\" height=\"230\" fill=\"url(#ai-dots)\"/>\n    <g fill=\"none\" stroke=\"#0b0c0e\" opacity=\".28\">\n      <circle cx=\"282\" cy=\"112\" r=\"94\" stroke-width=\"1.5\" stroke-dasharray=\"4 7\"/>\n      <circle cx=\"282\" cy=\"112\" r=\"112\" stroke-width=\"1.2\"/>\n    </g>\n    <text x=\"12\" y=\"216\" font-family=\"Unbounded, Arial, sans-serif\" font-weight=\"900\" font-size=\"102\" fill=\"#0b0c0e\" letter-spacing=\"-5\">AI</text>\n    <circle cx=\"282\" cy=\"112\" r=\"64\" fill=\"#0b0c0e\"/>\n    <circle cx=\"282\" cy=\"112\" r=\"56\" fill=\"url(#ai-orb)\"/>\n    <path d=\"M262 106c8-20 32-22 42-4\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".65\"/>\n    <path d=\"M348 42l7 18 18 7-18 7-7 18-7-18-18-7 18-7z\" fill=\"#0b0c0e\"/>\n    <path d=\"M54 48l5 12 12 5-12 5-5 12-5-12-12-5 12-5z\" fill=\"#fffdf8\"/>\n    <g transform=\"rotate(-4 316 188)\">\n      <rect x=\"238\" y=\"172\" width=\"156\" height=\"32\" rx=\"16\" fill=\"#14151a\"/>\n      <text x=\"254\" y=\"193\" font-family=\"'JetBrains Mono', Consolas, monospace\" font-weight=\"700\" font-size=\"12\" fill=\"#ccff3f\">prompt → code</text>\n    </g>\n    </svg>"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+<!-- HEAD -->
+<!-- HEADER -->
+
+<main id="main">
+  <section class="course-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="../index.html">Главная</a><span>/</span>
+        <a href="../index.html#courses">Курсы</a><span>/</span>
+        <span aria-current="page">%%TITLE%%</span>
+      </nav>
+
+      <div class="course-hero-grid">
+        <div class="course-hero-copy">
+          <div class="course-hero-top">
+            <span class="chip-cat">%%CAT%%</span>
+            <span class="chip-num">курс %%NUM%% из 10</span>
+          </div>
+          <h1>%%TITLE%%</h1>
+          <p class="course-hero-lead">%%LEAD%%</p>
+          <div class="meta-pills">
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>%%MODULES%% модуля</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.8V8l2.2 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>%%HOURS%% часов</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 3.5h4.2c.7 0 1.3.6 1.3 1.3V13c-.5-.5-1.2-.8-2-.8H3V3.5zM13 3.5H8.8c-.7 0-1.3.6-1.3 1.3V13c.5-.5 1.2-.8 2-.8h3.5V3.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>%%LESSONS%% уроков</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l1.8 3.8L14 6.4l-3 2.9.7 4.2L8 11.5l-3.7 2 .7-4.2-3-2.9 4.2-.6L8 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>%%LEVEL%%</span>
+            <span class="meta-pill">0 ₽ с подпиской</span>
+          </div>
+          <div class="course-hero-actions">
+            <button class="btn btn-lime btn-lg" type="button" data-course-primary data-slug="%%SLUG%%">Учиться по подписке — 0 ₽</button>
+            <button class="btn btn-outline-light btn-lg" type="button" data-course-buy data-slug="%%SLUG%%">Купить навсегда за %%PRICE%% ₽</button>
+          </div>
+          <p class="course-hero-note">Цена курса — <b>%%PRICE%% ₽</b> навсегда. С подпиской от 249 ₽/мес этот и ещё 9 курсов доступны за <b>0 ₽</b>.</p>
+        </div>
+
+        <div class="course-stage">
+          <div class="course-cover-big">
+            %%COVER_SVG%%
+          </div>
+          <div class="hero-price-ticket">
+            <div><span class="hpt-old">навсегда</span><span class="hpt-price">%%PRICE%% ₽</span></div>
+            <span class="hpt-sep" aria-hidden="true"></span>
+            <span class="hpt-free">✓ 0 ₽ с подпиской</span>
+          </div>
+          <div class="round-sticker" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="courseStickerCircle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+              <text><textPath href="#courseStickerCircle" startOffset="0%">ВСЕ 10 КУРСОВ • 0 ₽ ДОПЛАТ • </textPath></text>
+            </svg>
+            <span class="sticker-center">↘</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="course-body">
+    <div class="wrap">
+      <div class="kicker" data-reveal>После курса ты сможешь</div>
+      <h2 class="block-title" data-reveal>Что ты освоишь</h2>
+      <div class="outcomes-grid" data-reveal>
+        %%OUTCOMES%%
+      </div>
+
+      <div class="course-main-grid" id="course-access">
+        <div class="course-program">
+          <div class="program-head">
+            <div>
+              <span class="kicker">Программа</span>
+              <h2>%%MODULES%% модуля · %%LESSONS%% уроков</h2>
+            </div>
+            <span class="program-sum">≈ %%HOURS%% часов практики</span>
+          </div>
+
+          %%PROGRAM%%
+
+          <div class="project-card">
+            <span class="kicker">Финальный проект</span>
+            <h3>%%PROJECT_TITLE%%</h3>
+            <p>%%PROJECT_DESC%%</p>
+            <span class="project-tag">✦ В портфолио после курса</span>
+          </div>
+        </div>
+
+        <aside class="course-aside" aria-label="Доступ к курсу">
+          <div class="access-card">
+            <span class="access-kicker">Этот курс + ещё 9</span>
+            <div class="access-price"><b>0 ₽</b><span>с подпиской</span></div>
+            <p>Курс входит в подписку КУРСОР вместе со всеми остальными. Оформи подписку — и каталог открыт целиком.</p>
+            <ul class="access-perks">
+              <li>Все 10 курсов без доплат</li>
+              <li>90 уроков и 10 проектов</li>
+              <li>Отмена в любой момент</li>
+            </ul>
+            <button class="btn btn-lime btn-block" type="button" data-course-primary data-slug="%%SLUG%%">Учиться по подписке — 0 ₽</button>
+            <div class="access-divider">или купить отдельно</div>
+            <button class="btn btn-outline-light btn-block" type="button" data-course-buy data-slug="%%SLUG%%">Купить навсегда за %%PRICE%% ₽</button>
+            <div class="access-total"><span>Все 10 курсов по отдельности</span><b>%%TOTAL_PRICE%% ₽</b></div>
+            <p class="access-note">Подписка от 249 ₽/мес при оплате за год · демо-оплата</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <section class="related-section">
+    <div class="wrap">
+      <div class="related-head">
+        <div>
+          <span class="kicker">Ещё из каталога</span>
+          <h2>Тебе может зайти</h2>
+        </div>
+        <a class="text-link" href="../index.html#courses">Все 10 курсов <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="related-grid">
+        %%RELATED%%
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+</body>
+</html>
