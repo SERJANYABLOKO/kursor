@@ -14,14 +14,14 @@
         <div class="course-hero-copy">
           <div class="course-hero-top">
             <span class="chip-cat">%%CAT%%</span>
-            <span class="chip-num">курс %%NUM%% из 10</span>
+            <span class="chip-num">%%NUM_LABEL%%</span>
           </div>
           <h1>%%TITLE%%</h1>
           <p class="course-hero-lead">%%LEAD%%</p>
           <div class="meta-pills">
-            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>%%MODULES%% модуля</span>
-            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.8V8l2.2 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>%%HOURS%% часов</span>
-            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 3.5h4.2c.7 0 1.3.6 1.3 1.3V13c-.5-.5-1.2-.8-2-.8H3V3.5zM13 3.5H8.8c-.7 0-1.3.6-1.3 1.3V13c.5-.5 1.2-.8 2-.8h3.5V3.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>%%LESSONS%% уроков</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>%%MODULES%% %%MODULES_WORD%%</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.8V8l2.2 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>%%HOURS%% %%HOURS_WORD%%</span>
+            <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 3.5h4.2c.7 0 1.3.6 1.3 1.3V13c-.5-.5-1.2-.8-2-.8H3V3.5zM13 3.5H8.8c-.7 0-1.3.6-1.3 1.3V13c.5-.5 1.2-.8 2-.8h3.5V3.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>%%LESSONS%% %%LESSONS_WORD%%</span>
             <span class="meta-pill"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l1.8 3.8L14 6.4l-3 2.9.7 4.2L8 11.5l-3.7 2 .7-4.2-3-2.9 4.2-.6L8 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>%%LEVEL%%</span>
             <span class="meta-pill">0 ₽ с подпиской</span>
           </div>
@@ -29,7 +29,7 @@
             <button class="btn btn-lime btn-lg" type="button" data-course-primary data-slug="%%SLUG%%">Учиться по подписке — 0 ₽</button>
             <button class="btn btn-outline-light btn-lg" type="button" data-course-buy data-slug="%%SLUG%%">Купить навсегда за %%PRICE%% ₽</button>
           </div>
-          <p class="course-hero-note">Цена курса — <b>%%PRICE%% ₽</b> навсегда. С подпиской от 249 ₽/мес этот и ещё 9 курсов доступны за <b>0 ₽</b>.</p>
+          <p class="course-hero-note">Цена курса — <b>%%PRICE%% ₽</b> навсегда. С подпиской от 499 ₽/мес этот и ещё 9 курсов доступны за <b>0 ₽</b>.</p>
         </div>
 
         <div class="course-stage">
@@ -66,9 +66,9 @@
           <div class="program-head">
             <div>
               <span class="kicker">Программа</span>
-              <h2>%%MODULES%% модуля · %%LESSONS%% уроков</h2>
+              <h2>%%MODULES%% %%MODULES_WORD%% · %%LESSONS%% %%LESSONS_WORD%%</h2>
             </div>
-            <span class="program-sum">≈ %%HOURS%% часов практики</span>
+            <span class="program-sum">≈ %%HOURS%% %%HOURS_WORD%% практики</span>
           </div>
 
           %%PROGRAM%%
@@ -95,7 +95,7 @@
             <div class="access-divider">или купить отдельно</div>
             <button class="btn btn-outline-light btn-block" type="button" data-course-buy data-slug="%%SLUG%%">Купить навсегда за %%PRICE%% ₽</button>
             <div class="access-total"><span>Все 10 курсов по отдельности</span><b>%%TOTAL_PRICE%% ₽</b></div>
-            <p class="access-note">Подписка от 249 ₽/мес при оплате за год · демо-оплата</p>
+            <p class="access-note">Подписка от 499 ₽/мес при оплате за год · демо-оплата</p>
           </div>
         </aside>
       </div>

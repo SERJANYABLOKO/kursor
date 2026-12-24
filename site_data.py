@@ -3,6 +3,7 @@
 
 from site_data_a import COURSES as _A
 from site_data_b import COURSES as _B
+from site_data_c import DEMO_COURSE
 
 BRAND = "КУРСОР"
 BRAND_LATIN = "KURSOR"
@@ -11,10 +12,10 @@ REPO_URL = "https://github.com/SERJANYABLOKO/kursor"
 GITHUB_USER = "SERJANYABLOKO"
 
 SUBSCRIPTION = {
-    "monthly": 399,
-    "annual": 2990,
-    "annual_per_month": 249,
-    "annual_save": 1798,
+    "monthly": 799,
+    "annual": 5990,
+    "annual_per_month": 499,
+    "annual_save": 3598,
     "annual_save_percent": 38,
 }
 
@@ -42,6 +43,8 @@ def enrich(courses=None):
 
 
 enrich()
+enrich([DEMO_COURSE])
+ALL_COURSES = [DEMO_COURSE] + COURSES
 
 TOTAL_PRICE = sum(c["price"] for c in COURSES)
 MIN_PRICE = min(c["price"] for c in COURSES)

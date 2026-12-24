@@ -67,9 +67,10 @@ with sync_playwright() as p:
 
     # Переключатель подписки
     page.locator('[data-billing="annual"]').click()
-    check("annual price 2 990 ₽", page.locator("[data-sub-price]").inner_text() == "2 990 ₽", page.locator("[data-sub-price]").inner_text())
+    check("annual price 5 990 ₽", page.locator("[data-sub-price]").inner_text() == "5 990 ₽", page.locator("[data-sub-price]").inner_text())
     page.locator('[data-billing="monthly"]').click()
-    check("monthly price 399 ₽", page.locator("[data-sub-price]").inner_text() == "399 ₽")
+    check("monthly price 799 ₽", page.locator("[data-sub-price]").inner_text() == "799 ₽", page.locator("[data-sub-price]").inner_text())
+    check("demo banner visible", page.locator(".demo-banner").is_visible())
 
     # FAQ
     page.locator("#faq-q3").click()
@@ -80,7 +81,7 @@ with sync_playwright() as p:
     page.wait_for_timeout(250)
     check("checkout modal opens", page.locator("#checkoutModal").is_visible())
     page.locator('[data-checkout-plan="annual"]').click()
-    check("checkout annual total", page.locator("#checkoutTotal").inner_text() == "2 990 ₽", page.locator("#checkoutTotal").inner_text())
+    check("checkout annual total", page.locator("#checkoutTotal").inner_text() == "5 990 ₽", page.locator("#checkoutTotal").inner_text())
     page.locator("#checkoutSubmit").click()
     check("validation works", page.locator('#checkoutForm [data-field="name"]').get_attribute("class").find("has-error") >= 0)
     page.locator("#checkoutName").fill("Аня")
@@ -96,7 +97,7 @@ with sync_playwright() as p:
 
     # Кабинет
     page.goto(BASE + "account.html", wait_until="networkidle")
-    check("account renders courses", page.locator(".my-course").count() == 10, page.locator(".my-course").count())
+    check("account renders courses + demo", page.locator(".my-course").count() == 11, page.locator(".my-course").count())
     check("sub active", "Активна" in page.locator(".status-pill").first.inner_text())
     page.screenshot(path=str(OUT / "desktop-account.png"))
 
@@ -140,6 +141,24 @@ with sync_playwright() as p:
     page.locator("#paywallBack").click()
     page.wait_for_timeout(300)
     check("paywall back to course page", "courses/ai.html" in page.url, page.url)
+
+    # Бесплатный демо-курс без аккаунта и подписки
+    dctx = browser.new_context(viewport={"width": 1440, "height": 900})
+    dp = dctx.new_page()
+    attach(dp, "demo")
+    dp.goto(BASE + "courses/demo.html", wait_until="networkidle")
+    check("demo page primary = Начать бесплатно", "Начать бесплатно" in dp.locator("[data-course-primary]").first.inner_text())
+    check("demo has no buy buttons", dp.locator("[data-course-buy]").count() == 0)
+    dp.screenshot(path=str(OUT / "desktop-demo.png"))
+    dp.locator("[data-course-primary]").first.click()
+    dp.wait_for_timeout(350)
+    check("demo learn opens without subscription", dp.locator("#learnShell").is_visible() and not dp.locator("#learnPaywall").is_visible(), dp.url)
+    check("demo has 3 lessons", dp.locator("[data-lesson]").count() == 3, dp.locator("[data-lesson]").count())
+    for _ in range(3):
+        dp.locator("#nextLesson").click()
+        dp.wait_for_timeout(100)
+    check("demo certificate visible", dp.locator("#certificate").is_visible())
+    check("demo progress 3 / 3", dp.locator("#learnTopCount").inner_text() == "3 / 3", dp.locator("#learnTopCount").inner_text())
 
     # Мобильная версия
     mctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=1, is_mobile=True, has_touch=True)

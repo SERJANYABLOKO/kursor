@@ -41,7 +41,7 @@ h1{{font-family:Unbounded;font-weight:700;font-size:74px;line-height:1.02;letter
   </div>
   <div class="row"><span class="tag lime">10 курсов · все 0 ₽ с подпиской</span><span class="tag">149–749 ₽ навсегда</span><span class="tag">90 уроков · 10 проектов</span></div>
 </div>
-<div class="ticket"><small>подписка от</small><b>249 ₽/мес</b><span>0 ₽ доплат за курсы</span></div>
+<div class="ticket"><small>подписка от</small><b>499 ₽/мес</b><span>0 ₽ доплат + бесплатный демо</span></div>
 </body></html>'''
 
 tmp = ROOT / "_og_tmp.html"

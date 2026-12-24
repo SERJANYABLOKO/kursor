@@ -6,9 +6,11 @@
 
   const DATA = window.KURSOR_DATA || { courses: [], subscription: {}, totalPrice: 3940, totalLessons: 90 };
   const COURSES = DATA.courses || [];
+  const DEMO = DATA.demoCourse || null;
+  const ALL_COURSES = DEMO ? [DEMO, ...COURSES] : COURSES;
   const COURSE_MAP = {};
-  COURSES.forEach((c) => { COURSE_MAP[c.slug] = c; });
-  const SUB = DATA.subscription || { monthly: 399, annual: 2990, annual_per_month: 249, annual_save: 1798, annual_save_percent: 38 };
+  ALL_COURSES.forEach((c) => { COURSE_MAP[c.slug] = c; });
+  const SUB = DATA.subscription || { monthly: 799, annual: 5990, annual_per_month: 499, annual_save: 3598, annual_save_percent: 38 };
   const TOTAL_PRICES = DATA.totalPrice || 3940;
   const TOTAL_LESSONS = DATA.totalLessons || 90;
   const STORAGE_KEY = 'kursor_state_v1';
@@ -86,7 +88,7 @@
     return state.purchases.some((p) => p.slug === slug);
   }
   function hasAccess(slug) {
-    return ownsCourse(slug) || hasActiveSub();
+    return Boolean(DEMO && slug === DEMO.slug) || ownsCourse(slug) || hasActiveSub();
   }
   function getProgress(slug, course) {
     const p = state.progress[slug] || {};
@@ -376,7 +378,7 @@
         ? `Доступ ко всем 10 курсам на 365 дней. Это ${SUB.annual_per_month} ₽ в месяц — выгода ${SUB.annual_save_percent}% по сравнению с помесячной оплатой.`
         : 'Доступ ко всем 10 курсам на 30 дней. Все уроки, практики и проекты — без доплат за отдельные курсы.';
       perks = annual
-        ? ['Все 10 курсов — 0 ₽ доплат', `249 ₽ в месяц · экономия ${nbspPrice(SUB.annual_save)} ₽ в год`, '90 уроков и 10 проектов', 'Отмена в любой момент']
+        ? ['Все 10 курсов — 0 ₽ доплат', `${SUB.annual_per_month} ₽ в месяц · экономия ${nbspPrice(SUB.annual_save)} ₽ в год`, '90 уроков и 10 проектов', 'Отмена в любой момент']
         : ['Все 10 курсов — 0 ₽ доплат', '90 уроков и 10 проектов', 'Новые курсы внутри подписки', 'Отмена в любой момент'];
       oldLine = `вместо ${nbspPrice(TOTAL_PRICES)} ₽ по отдельности`;
       formHint = 'Аккаунт создастся автоматически в этом браузере. После оплаты откроются все 10 курсов.';
@@ -672,7 +674,7 @@
         <div class="dash-sub">
           <div class="dash-top"><span class="dash-label">Подписка КУРСОР</span><span class="status-pill off">${had ? 'Отменена' : 'Не активна'}</span></div>
           <h3>${had ? 'Подписка отменена' : 'Открой все 10 курсов'}</h3>
-          <p>${had ? 'Доступ к курсам по подписке закрыт, но купленные навсегда курсы и прогресс остались. Подписку можно оформить заново в любой момент.' : `Одна подписка — весь каталог: ${SUB.monthly} ₽/мес или ${nbspPrice(SUB.annual)} ₽/год (${SUB.annual_per_month} ₽/мес). Или покупай курсы по отдельности от 149 ₽.`}</p>
+          <p>${had ? 'Доступ к курсам по подписке закрыт, но купленные навсегда курсы и прогресс остались. Подписку можно оформить заново в любой момент.' : `Одна подписка — весь каталог: ${SUB.monthly} ₽/мес или ${nbspPrice(SUB.annual)} ₽/год (${SUB.annual_per_month} ₽/мес). Или покупай курсы по отдельности от ${DATA.minPrice || 149} ₽. А общий демо-курс бесплатен всем.`}</p>
           <div class="dash-meta">
             <div><span>Курсов по подписке</span><b>10</b></div>
             <div><span>Цена подписки</span><b class="lime">от ${SUB.annual_per_month} ₽/мес</b></div>
@@ -689,21 +691,23 @@
     let doneLessons = 0;
     COURSES.forEach((c) => { doneLessons += getProgress(c.slug, c).completed.length; });
 
-    const cardsHtml = COURSES.map((c) => {
+    const cardsHtml = ALL_COURSES.map((c) => {
       const prog = getProgress(c.slug, c);
       const done = prog.completed.length;
       const pct = Math.round((done / c.lessons_count) * 100);
       const owned = ownsCourse(c.slug);
       const open = hasAccess(c.slug);
-      const status = owned ? '<span class="my-access owned">Куплен навсегда</span>' : (open ? '<span class="my-access open">Доступен по подписке</span>' : '<span class="my-access closed">Закрыт</span>');
+      const status = c.demo ? '<span class="my-access open">Бесплатно всем</span>' : (owned ? '<span class="my-access owned">Куплен навсегда</span>' : (open ? '<span class="my-access open">Доступен по подписке</span>' : '<span class="my-access closed">Закрыт</span>'));
       let nextLesson = prog.last;
       if (done < c.lessons_count) {
         const firstUndone = c.lesson_list.find((l) => !prog.completed.includes(l.index));
         nextLesson = firstUndone ? firstUndone.index : 0;
       }
-      const foot = open
-        ? `<a class="my-link" href="${learnUrl(c.slug, nextLesson)}">${done > 0 ? 'Продолжить' : 'Начать учиться'}</a><span class="my-price">${done === c.lessons_count ? '<b>Курс пройден ✓</b>' : 'Доступ открыт'}</span>`
-        : `<a class="my-link" href="${courseUrl(c.slug)}">Открыть курс</a><span class="my-price"><b>0 ₽</b> с подпиской · или ${c.price} ₽</span>`;
+      const foot = c.demo
+        ? `<a class="my-link" href="${learnUrl(c.slug, nextLesson)}">${done > 0 ? 'Продолжить демо' : 'Пройти бесплатно'}</a><span class="my-price"><b>0 ₽</b> · без подписки</span>`
+        : (open
+          ? `<a class="my-link" href="${learnUrl(c.slug, nextLesson)}">${done > 0 ? 'Продолжить' : 'Начать учиться'}</a><span class="my-price">${done === c.lessons_count ? '<b>Курс пройден ✓</b>' : 'Доступ открыт'}</span>`
+          : `<a class="my-link" href="${courseUrl(c.slug)}">Открыть курс</a><span class="my-price"><b>0 ₽</b> с подпиской · или ${c.price} ₽</span>`);
       return `
       <article class="my-course">
         <div class="my-cover">${c.cover_svg}<span class="my-cover-num">${esc(c.num)}</span></div>
@@ -788,7 +792,11 @@
       const slug = btn.getAttribute('data-slug');
       const c = COURSE_MAP[slug];
       if (!c) return;
-      if (hasAccess(slug)) {
+      if (c.demo) {
+        const done = getProgress(slug, c).completed.length;
+        btn.textContent = done > 0 ? 'Продолжить демо →' : 'Начать бесплатно →';
+        btn.classList.remove('btn-has-access');
+      } else if (hasAccess(slug)) {
         const done = getProgress(slug, c).completed.length;
         btn.textContent = done > 0 ? 'Продолжить обучение' : 'Начать учиться';
         btn.classList.add('btn-has-access');

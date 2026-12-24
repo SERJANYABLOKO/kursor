@@ -19,11 +19,40 @@ def cover_svg(course):
         "sql": _sql,
         "react": _react,
         "ai": _ai,
+        "demo": _demo,
     }[slug](slug)
     return (
         f'<svg class="cover-svg" viewBox="0 0 400 230" role="img" aria-label="{label}" '
         f'xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">{body}</svg>'
     )
+
+
+def _demo(u):
+    return f'''
+    <defs>
+      <pattern id="{u}-dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#0b0c0e" opacity=".18"/></pattern>
+      <radialGradient id="{u}-glow" cx="70%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff" stop-opacity=".8"/><stop offset="1" stop-color="#ccff3f" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="400" height="230" fill="#ccff3f"/>
+    <rect width="400" height="230" fill="url(#{u}-dots)"/>
+    <circle cx="320" cy="70" r="120" fill="url(#{u}-glow)"/>
+    <circle cx="42" cy="204" r="74" fill="#b7ee25"/>
+    <text x="18" y="216" font-family="{FONT_D}" font-weight="900" font-size="96" fill="#0b0c0e" letter-spacing="-5">00</text>
+    <g transform="rotate(-3 244 126)">
+      <rect x="128" y="40" width="248" height="176" rx="18" fill="#0b0c0e" stroke="#0b0c0e" stroke-width="2.5"/>
+      <circle cx="150" cy="60" r="4.5" fill="#ff7b54"/><circle cx="165" cy="60" r="4.5" fill="#ffd43b"/><circle cx="180" cy="60" r="4.5" fill="#ccff3f"/>
+      <text x="198" y="64" font-family="{FONT_M}" font-size="10.5" fill="#fffdf8" opacity=".6">demo.html</text>
+      <text x="150" y="96" font-family="{FONT_M}" font-size="13" fill="#ff7ab8">&lt;h1&gt;</text>
+      <text x="164" y="118" font-family="{FONT_M}" font-weight="700" font-size="15" fill="#ccff3f">Привет, IT!</text>
+      <text x="150" y="140" font-family="{FONT_M}" font-size="13" fill="#ff7ab8">&lt;/h1&gt;</text>
+      <rect x="150" y="156" width="118" height="34" rx="17" fill="#ccff3f"/>
+      <text x="166" y="178" font-family="{FONT_M}" font-weight="700" font-size="11.5" fill="#0b0c0e">&lt;button&gt;Старт&lt;/button&gt;</text>
+    </g>
+    <g transform="rotate(7 92 58)">
+      <rect x="22" y="36" width="150" height="36" rx="18" fill="#0b0c0e"/>
+      <text x="40" y="59" font-family="{FONT_M}" font-weight="700" font-size="12.5" fill="#ccff3f">БЕСПЛАТНО ВСЕМ</text>
+    </g>
+    '''
 
 
 def _html(u):

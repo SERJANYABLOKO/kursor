@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://serjanyabloko.github.io/kursor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://serjanyabloko.github.io/kursor/index.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://serjanyabloko.github.io/kursor/courses/demo.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://serjanyabloko.github.io/kursor/courses/html.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://serjanyabloko.github.io/kursor/courses/css.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://serjanyabloko.github.io/kursor/courses/javascript.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

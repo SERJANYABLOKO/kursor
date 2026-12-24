@@ -207,7 +207,9 @@
       const lastUpdate = prog.updatedAt || new Date().toISOString();
       els.certCourse.textContent = course.title;
       els.certName.textContent = (K.getState().user && K.getState().user.name) || 'Студент КУРСОР';
-      els.certMeta.textContent = `${total} из ${total} уроков · ${course.modules_count} модуля`;
+      const m = course.modules_count;
+      const modWord = (m % 10 === 1 && m % 100 !== 11) ? 'модуль' : (m % 10 >= 2 && m % 10 <= 4 && (m % 100 < 12 || m % 100 > 14) ? 'модуля' : 'модулей');
+      els.certMeta.textContent = `${total} из ${total} уроков · ${m} ${modWord}`;
       els.certDate.textContent = `выдан ${K.formatDate(lastUpdate)}`;
     }
 

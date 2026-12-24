@@ -8,9 +8,9 @@ import re
 
 from covers import cover_svg
 from site_data import (
-    BRAND, CATEGORIES, CATEGORY_COUNTS, COURSES, COURSES_BY_SLUG, GITHUB_USER,
-    MAX_PRICE, MIN_PRICE, REPO_URL, SITE_URL, SUBSCRIPTION, TOTAL_LESSONS,
-    TOTAL_PRICE,
+    ALL_COURSES, BRAND, CATEGORIES, CATEGORY_COUNTS, COURSES, COURSES_BY_SLUG,
+    DEMO_COURSE, GITHUB_USER, MAX_PRICE, MIN_PRICE, REPO_URL, SITE_URL,
+    SUBSCRIPTION, TOTAL_LESSONS, TOTAL_PRICE,
 )
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -18,6 +18,7 @@ TEMPLATES = ROOT / "templates"
 ASSETS = ROOT / "assets"
 
 SHORT = {
+    "demo": "Бесплатный демо",
     "html": "HTML с нуля",
     "css": "CSS: вёрстка",
     "javascript": "JavaScript",
@@ -90,6 +91,7 @@ def site_header(prefix="", home_href=None):
         <span class="logo-word">КУРСОР</span>
       </a>
       <nav class="main-nav" aria-label="Основная навигация">
+        <a href="{prefix}courses/demo.html" class="nav-demo">Демо</a>
         <a href="{prefix}index.html#courses">Курсы</a>
         <a href="{prefix}index.html#subscription">Подписка</a>
         <a href="{prefix}index.html#format">Как учимся</a>
@@ -109,6 +111,7 @@ def site_header(prefix="", home_href=None):
   </header>
   <div class="mobile-menu" id="mobileMenu" hidden>
     <nav aria-label="Мобильная навигация">
+      <a href="{prefix}courses/demo.html">Бесплатный демо <span>0 ₽</span></a>
       <a href="{prefix}index.html#courses">Курсы <span>10</span></a>
       <a href="{prefix}index.html#subscription">Подписка <span>0 ₽</span></a>
       <a href="{prefix}index.html#format">Как учимся <span>→</span></a>
@@ -123,8 +126,11 @@ def site_header(prefix="", home_href=None):
 
 
 def site_footer(prefix=""):
-    course_links = "\n          ".join(
-        f'<li><a href="{prefix}courses/{c["slug"]}.html">{c["num"]} · {esc(SHORT[c["slug"]])}</a></li>' for c in COURSES[:5]
+    course_links = (
+        f'<li><a href="{prefix}courses/demo.html">00 · Бесплатный демо</a></li>\n          '
+        + "\n          ".join(
+            f'<li><a href="{prefix}courses/{c["slug"]}.html">{c["num"]} · {esc(SHORT[c["slug"]])}</a></li>' for c in COURSES[:4]
+        )
     )
     return f'''<footer class="site-footer">
     <div class="wrap footer-top">
@@ -214,6 +220,72 @@ def promo_tile(prefix=""):
       </aside>'''.replace(f"{TOTAL_PRICE:,}", f"{TOTAL_PRICE:,}".replace(",", " "))
 
 
+def demo_banner():
+    return f'''<a class="demo-banner" href="courses/demo.html" data-reveal>
+        <span class="db-cover" aria-hidden="true">{cover_svg(DEMO_COURSE)}</span>
+        <span class="db-copy">
+          <span class="db-badge">✦ Бесплатно всем · без подписки и регистрации</span>
+          <strong>Общий демо-курс: первый шаг в IT</strong>
+          <span>3 урока · 1 час · попробуй обучение до покупки и собери первую страницу</span>
+        </span>
+        <span class="db-go">Пройти демо <span aria-hidden="true">→</span></span>
+      </a>'''
+
+
+def replace_between(text, start, end, replacement):
+    a = text.find(start)
+    if a == -1:
+        return text
+    a += len(start)
+    b = text.find(end, a)
+    if b == -1:
+        return text
+    return text[:a] + replacement + text[b:]
+
+
+def demo_overrides(page):
+    """Адаптируем шаблон страницы курса под бесплатный демо-курс."""
+    page = replace_between(
+        page,
+        '<div class="course-hero-actions">',
+        '</div>\n          <p class="course-hero-note">',
+        '<button class="btn btn-lime btn-lg" type="button" data-course-primary data-slug="demo">Начать бесплатно <span class="arr" aria-hidden="true">→</span></button>\n          ',
+    )
+    page = replace_between(
+        page,
+        '<p class="course-hero-note">',
+        '</p>',
+        'Демо-курс открыт <b>всем бесплатно</b>: без подписки, оплаты и регистрации. Прогресс сохранится в этом браузере.',
+    )
+    page = replace_between(
+        page,
+        '<div class="hero-price-ticket">',
+        '</div>\n          <div class="round-sticker"',
+        '<div><span class="hpt-old">для всех</span><span class="hpt-price">0 ₽</span></div>\n            <span class="hpt-sep" aria-hidden="true"></span>\n            <span class="hpt-free">✓ без подписки</span>\n          '
+    )
+    page = replace_between(
+        page,
+        '<aside class="course-aside" aria-label="Доступ к курсу">',
+        '</aside>',
+        '''<div class="access-card">
+            <span class="access-kicker">Бесплатный демо</span>
+            <div class="access-price"><b>0 ₽</b><span>всем желающим</span></div>
+            <p>Попробуй, как устроено обучение, прежде чем выбирать подписку или покупать курс. Никаких условий и платежей.</p>
+            <ul class="access-perks">
+              <li>Без регистрации и подписки</li>
+              <li>3 коротких урока и практика</li>
+              <li>Первый проект за час</li>
+            </ul>
+            <button class="btn btn-lime btn-block" type="button" data-course-primary data-slug="demo">Начать бесплатно <span class="arr" aria-hidden="true">→</span></button>
+            <div class="access-total"><span>После демо</span><b>10 курсов по подписке</b></div>
+            <p class="access-note">Подписка от 499 ₽/мес при оплате за год · демо бесплатно всегда</p>
+          </div>
+        '''
+    )
+    page = page.replace("ВСЕ 10 КУРСОВ • 0 ₽ ДОПЛАТ • ", "БЕСПЛАТНЫЙ ДЕМО • 0 ₽ ВСЕМ • ")
+    return page
+
+
 def receipt_rows():
     rows = []
     for c in COURSES:
@@ -236,6 +308,39 @@ def catalog_chips():
             f'{esc(label)} <span class="chip-count">{counts[label]}</span></button>'
         )
     return "\n          ".join(out)
+
+
+def module_word(n):
+    mod10, mod100 = n % 10, n % 100
+    if 10 < mod100 < 20:
+        return "модулей"
+    if mod10 == 1:
+        return "модуль"
+    if 2 <= mod10 <= 4:
+        return "модуля"
+    return "модулей"
+
+
+def lessons_word(n):
+    mod10, mod100 = n % 10, n % 100
+    if 10 < mod100 < 20:
+        return "уроков"
+    if mod10 == 1:
+        return "урок"
+    if 2 <= mod10 <= 4:
+        return "урока"
+    return "уроков"
+
+
+def hours_word(n):
+    mod10, mod100 = n % 10, n % 100
+    if 10 < mod100 < 20:
+        return "часов"
+    if mod10 == 1:
+        return "час"
+    if 2 <= mod10 <= 4:
+        return "часа"
+    return "часов"
 
 
 def course_page_tokens(c, prefix="../"):
@@ -289,8 +394,12 @@ def course_page_tokens(c, prefix="../"):
         "%%PRICE%%": str(c["price"]),
         "%%LEVEL%%": esc(c["level"]),
         "%%HOURS%%": str(c["hours"]),
+        "%%HOURS_WORD%%": hours_word(c["hours"]),
+        "%%NUM_LABEL%%": "бесплатный демо · 00" if c == DEMO_COURSE else f"курс {c['num']} из 10",
         "%%LESSONS%%": str(lessons),
+        "%%LESSONS_WORD%%": lessons_word(lessons),
         "%%MODULES%%": str(c["modules_count"]),
+        "%%MODULES_WORD%%": module_word(c["modules_count"]),
         "%%TOTAL_PRICE%%": f"{TOTAL_PRICE:,}".replace(",", " "),
         "%%OUTCOMES%%": outcomes,
         "%%PROGRAM%%": "\n          ".join(program),
@@ -324,7 +433,16 @@ def build():
         )}
         d["short"] = SHORT[c["slug"]]
         d["cover_svg"] = cover_svg(c)
+        d["demo"] = False
         public_courses.append(d)
+    demo = {k: DEMO_COURSE[k] for k in (
+        "slug", "num", "title", "category", "price", "level", "hours", "accent", "accent_ink",
+        "popular", "desc", "lead", "tags", "outcomes", "project", "modules",
+        "lessons_count", "modules_count", "lesson_list",
+    )}
+    demo["short"] = SHORT["demo"]
+    demo["cover_svg"] = cover_svg(DEMO_COURSE)
+    demo["demo"] = True
     payload = {
         "brand": BRAND,
         "siteUrl": SITE_URL,
@@ -336,6 +454,7 @@ def build():
         "totalLessons": TOTAL_LESSONS,
         "categories": CATEGORIES,
         "courses": public_courses,
+        "demoCourse": demo,
     }
     js = "window.KURSOR_DATA = " + json.dumps(payload, ensure_ascii=False).replace("</", "<\\/") + ";\n"
     write(ASSETS / "js" / "data.js", js)
@@ -354,6 +473,7 @@ def build():
         "<!-- HEAD -->": head(title, description, extra_css=(), body_class="page-home"),
         "<!-- HEADER -->": site_header("", home_href="#top"),
         "<!-- FOOTER -->": site_footer(""),
+        "<!-- DEMO_BANNER -->": demo_banner(),
         "<!-- COURSE_CARDS -->": cards,
         "<!-- PROMO_TILE -->": promo_tile(),
         "<!-- RECEIPT_ROWS -->": receipt_rows(),
@@ -376,8 +496,11 @@ def build():
 
     # ---------- course pages ----------
     ctpl = (TEMPLATES / "course.html").read_text(encoding="utf-8")
-    for c in COURSES:
-        title_c = f"{c['title']} — курс за {c['price']} ₽ или 0 ₽ с подпиской | КУРСОР"
+    for c in ALL_COURSES:
+        title_c = (
+            f"{c['title']} — бесплатно для всех | КУРСОР" if c == DEMO_COURSE
+            else f"{c['title']} — курс за {c['price']} ₽ или 0 ₽ с подпиской | КУРСОР"
+        )
         desc_c = c["lead"][:158].rsplit(" ", 1)[0] + "…" if len(c["lead"]) > 158 else c["lead"]
         page = ctpl
         tokens = course_page_tokens(c, "../")
@@ -391,6 +514,8 @@ def build():
         tokens["<!-- FOOTER -->"] = site_footer("../")
         for k, v in tokens.items():
             page = page.replace(k, v)
+        if c == DEMO_COURSE:
+            page = demo_overrides(page)
         write(ROOT / "courses" / f"{c['slug']}.html", page)
 
     # ---------- account ----------
@@ -433,14 +558,14 @@ def build():
     # ---------- static extras ----------
     write(ROOT / ".nojekyll", "")
     write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /account.html\nDisallow: /learn.html\n\nSitemap: {SITE_URL}sitemap.xml\n")
-    urls = [f"{SITE_URL}", f"{SITE_URL}index.html"] + [f"{SITE_URL}courses/{c['slug']}.html" for c in COURSES]
+    urls = [f"{SITE_URL}", f"{SITE_URL}index.html", f"{SITE_URL}courses/demo.html"] + [f"{SITE_URL}courses/{c['slug']}.html" for c in COURSES]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         sitemap.append(f"  <url><loc>{u}</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>")
     sitemap.append("</urlset>\n")
     write(ROOT / "sitemap.xml", "\n".join(sitemap))
 
-    print(f"Собрано: index.html, {len(COURSES)} страниц курсов, account.html, learn.html, data.js")
+    print(f"Собрано: index.html, {len(ALL_COURSES)} страниц курсов (включая бесплатный демо), account.html, learn.html, data.js")
     print(f"Курсы: {MIN_PRICE}–{MAX_PRICE} ₽, сумма {TOTAL_PRICE} ₽, уроков {TOTAL_LESSONS}")
 
 
