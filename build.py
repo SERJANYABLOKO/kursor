@@ -396,6 +396,7 @@ def course_page_tokens(c, prefix="../"):
         "%%HOURS%%": str(c["hours"]),
         "%%HOURS_WORD%%": hours_word(c["hours"]),
         "%%NUM_LABEL%%": "бесплатный демо · 00" if c == DEMO_COURSE else f"курс {c['num']} из 10",
+        "%%FREE_PILL%%": "0 ₽ без подписки" if c == DEMO_COURSE else "0 ₽ с подпиской",
         "%%LESSONS%%": str(lessons),
         "%%LESSONS_WORD%%": lessons_word(lessons),
         "%%MODULES%%": str(c["modules_count"]),
